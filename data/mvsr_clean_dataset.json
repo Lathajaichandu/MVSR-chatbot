@@ -1,0 +1,2994 @@
+{
+  "intents": [
+    {
+      "tag": "college_establishment",
+      "patterns": [
+        "When was MVSR established?",
+        "Tell me about the history of MVSR Engineering College",
+        "Is MVSR an autonomous college?",
+        "MVSREC background information"
+      ],
+      "responses": [
+        "Maturi Venkata Subba Rao (MVSR) Engineering College was established in 1981. It is an AUTONOMOUS institution and is affiliated with Osmania University."
+      ]
+    },
+    {
+      "tag": "courses_offered",
+      "patterns": [
+        "What courses are available in MVSR?",
+        "List of engineering branches in MVSREC",
+        "Does the college have PG or MBA?",
+        "Tell me about CSE allied branches like AI ML or IoT"
+      ],
+      "responses": [
+        "MVSR offers B.E. programs in Civil, CSE (with specializations in AI/ML, DS, and IoT-CS-BcT), ECE, EEE, IT, and Mechanical Engineering. It also offers PG programs in Civil, CSE, ECE, Mechanical, and an MBA."
+      ]
+    },
+    {
+      "tag": "phd_research_centre",
+      "patterns": [
+        "Can I do a Ph.D. at MVSR?",
+        "Is MVSREC recognized for research?",
+        "Which branches offer Ph.D. programs in MVSR?"
+      ],
+      "responses": [
+        "Yes, MVSR is recognized by Osmania University as a Centre for pursuing research leading to the award of a Ph.D. Degree in the disciplines of CSE, ECE, and Mechanical Engineering."
+      ]
+    },
+    {
+      "tag": "campus_location_size",
+      "patterns": [
+        "Where is MVSR college located?",
+        "How far is MVSR from Hyderabad city center?",
+        "Tell me about the MVSR campus location"
+      ],
+      "responses": [
+        "The college is located in a sprawling campus at Nadergul, which is just 16 kilometers away from the Hyderabad city centre."
+      ]
+    },
+    {
+      "tag": "faculty_strength",
+      "patterns": [
+        "How is the faculty at MVSR?",
+        "How many professors are there in MVSREC?",
+        "Do faculty do any consultancy work?"
+      ],
+      "responses": [
+        "MVSR has over 200 highly qualified and dedicated faculty members. Faculty from various departments also handle consultancy assignments for reputed bodies like GHMC and defense laboratories."
+      ]
+    },
+    {
+      "tag": "accreditations_awards",
+      "patterns": [
+        "Is MVSR accredited by NBA?",
+        "What are the certifications of MVSREC?",
+        "Tell me about National Employability Award"
+      ],
+      "responses": [
+        "MVSR is an ISO 9001:2015 certified Institution, and its UG programs have been accredited by the NBA thrice. Additionally, the college was awarded the National Employability Award in 2013 by Aspiring Minds."
+      ]
+    },
+    {
+      "tag": "placements_percentage",
+      "patterns": [
+        "What is the placement percentage in MVSR?",
+        "Which companies visit MVSR for campus placements?",
+        "MVSREC average placements info"
+      ],
+      "responses": [
+        "About 70% of the students get placed through campus placements in top MNCs like Cognizant, Infosys, Wipro, Capgemini, Deloitte, CSC, Intergraph, and other reputed core companies."
+      ]
+    },
+    {
+      "tag": "campus_amenities",
+      "patterns": [
+        "What facilities are available on campus?",
+        "Does MVSR have a library or sports facilities?",
+        "Is there a medical dispensary inside the college?"
+      ],
+      "responses": [
+        "The campus features spacious instructional facilities, upgraded laboratories, a sophisticated Digital Library with an impressive repository of books/journals, excellent indoor and outdoor sports facilities, and an on-campus dispensary (medical clinic) for students and staff."
+      ]
+    },
+    {
+      "tag": "college_vision",
+      "patterns": [
+        "What is the vision of MVSR Engineering College?",
+        "Tell me about the vision of MVSREC",
+        "What is the main goal or vision of the college?",
+        "Vision and mission of mvsr"
+      ],
+      "responses": [
+        "The vision of MVSR Engineering College is to impart technical education of the highest standards, producing technically competent, confident, and socially responsible engineers."
+      ]
+    },
+    {
+      "tag": "college_mission",
+      "patterns": [
+        "What is the mission of MVSR Engineering College?",
+        "Tell me about the mission statements of MVSREC",
+        "What are the core missions of the college?",
+        "How does MVSR plan to achieve its vision?"
+      ],
+      "responses": [
+        "The mission of MVSR Engineering College includes: 1. Imparting adequate fundamental knowledge, technical, and soft skills to students. 2. Making the learning process exciting, stimulating, and joyful. 3. Creating a climate conducive to an excellent teaching-learning process. 4. Bringing out creativity in students. 5. Contributing to the advancement of engineering & technology. 6. Making a positive contribution to meet societal needs."
+      ]
+    },
+    {
+      "tag": "nba_accreditation_status",
+      "patterns": [
+        "Which courses are NBA accredited in MVSR?",
+        "Is CSE accredited by NBA?",
+        "Tell me about NBA accreditation status of MVSREC",
+        "List of NBA accredited programs in MVSR"
+      ],
+      "responses": [
+        "MVSR Engineering College has NBA accreditation for 6 core Under Graduate (UG) courses: 1. Civil Engineering, 2. Computer Science and Engineering (CSE), 3. Electrical and Electronics Engineering (EEE), 4. Electronics and Communication Engineering (ECE), 5. Information Technology (IT), and 6. Mechanical Engineering."
+      ]
+    },
+    {
+      "tag": "nba_not_applied_courses",
+      "patterns": [
+        "Is Automobile engineering NBA accredited?",
+        "Which courses in MVSR are not accredited by NBA?",
+        "Are PG courses in MVSR NBA accredited?"
+      ],
+      "responses": [
+        "The programs that are currently NOT applied for NBA accreditation include: UG Automobile Engineering, and PG programs including M.E. VLSI & Embedded Systems, M.E. CAD/CAM, M.Tech CSE, and M.E. Structural Engineering."
+      ]
+    },
+    {
+      "tag": "naac_accreditation_status",
+      "patterns": [
+        "What is the NAAC grade of MVSR?",
+        "Is MVSREC NAAC accredited?",
+        "Tell me about NAAC accreditation status"
+      ],
+      "responses": [
+        "MVSR Engineering College is NAAC accredited with a 'B++' Grade."
+      ]
+    },
+    {
+      "tag": "accreditation_letters_download",
+      "patterns": [
+        "Where can I download NBA accreditation letter?",
+        "How to get NAAC accreditation letter of MVSR?",
+        "Mandatory disclosure documents download"
+      ],
+      "responses": [
+        "The official NBA Accreditation letter, NAAC Accreditation letter, and Mandatory Disclosure sheets can be downloaded directly from the official MVSR Engineering College administration portal."
+      ]
+    },
+    {
+      "tag": "infrastructure_classrooms",
+      "patterns": [
+        "How many classrooms are there in MVSR?",
+        "Tell me about classroom infrastructure and sizes",
+        "What is the room size of classrooms in MVSREC?",
+        "Classroom details block"
+      ],
+      "responses": [
+        "MVSR Engineering College features 63 well-ventilated classrooms (e.g., Room IDs like CEF01B, CSF17, ECF05, MEF02, S1F01). The standard room area for most classrooms is 80 Sqm, with specialized lecture halls ranging up to 142 Sqm (CSS07)."
+      ]
+    },
+    {
+      "tag": "infrastructure_laboratories",
+      "patterns": [
+        "How many labs or laboratories are in MVSR?",
+        "What is the size of engineering labs in college?",
+        "Does MVSR have research labs or computer labs?",
+        "List of lab facilities"
+      ],
+      "responses": [
+        "The college houses 73 specialized laboratory rooms including standard engineering labs, computer centers, a Language Laboratory (S1S08 - 120 Sqm), and dedicated Research Laboratories (e.g., CSG05 and MEB05). Lab sizes range from 66 Sqm up to massive 375 Sqm setups (S1G03) to accommodate advanced hardware and machinery setups."
+      ]
+    },
+    {
+      "tag": "infrastructure_tutorial_rooms",
+      "patterns": [
+        "Are there any tutorial rooms in MVSR?",
+        "Where are remedial classes or tutorials conducted?",
+        "Tutorial rooms count and size"
+      ],
+      "responses": [
+        "MVSR features 15 dedicated Tutorial Rooms (Room IDs like CSF13, ECF08, LBF01, S2T01A-B) designed for group discussions and remedial learning. The standard area for these rooms is around 40 to 50 Sqm, with specialized rooms up to 68 Sqm."
+      ]
+    },
+    {
+      "tag": "infrastructure_workshops_centers",
+      "patterns": [
+        "Tell me about workshop facilities in MVSR",
+        "Where is the computer center in college?",
+        "What is the area of workshops in MVSREC?"
+      ],
+      "responses": [
+        "MVSR includes 3 massive heavy-duty Workshops (ECB01A, ECB01B, and an Additional Workshop HMG04) spanning up to 250 Sqm. It also features 2 main central Computer Centers located at LBF06 and S2G04, each covering a large area of 150 Sqm."
+      ]
+    },
+    {
+      "tag": "infrastructure_exam_cell_disabled",
+      "patterns": [
+        "Where is the exam control office located?",
+        "What is the size of the exam branch?",
+        "Is MVSR campus disabled friendly?",
+        "Facilities for elderly persons in college"
+      ],
+      "responses": [
+        "The Exam Control Office at MVSR features a highly sophisticated processing area spanning 200 Sqmts. Additionally, the entire campus architecture enforces a Barrier-Free Environment equipped with specialized infrastructure tailored for differently-abled and elderly persons."
+      ]
+    },
+    {
+      "tag": "college_founder_gopal_rao",
+      "patterns": [
+        "Who is Sri Maturi Gopal Rao?",
+        "Tell me about the founder Maturi Gopal Rao",
+        "What are the achievements of Sri Maturi Gopal Rao?",
+        "Who built Nagarjunasagar Dam from MVSR founders?"
+      ],
+      "responses": [
+        "Sri Maturi Gopal Rao (Born: Sept 10, 1917 | Died: Sept 2, 1997) was a brilliant engineer who topped the Hyderabad Public Service Commission selection. He is prominently known for constructing the world's largest masonry structure, the Nagarjunasagar Dam, from foundations to completion. He served as Chief Engineer for Andhra Pradesh and the Government of India (Ministry of Energy), Chairman of AP State Construction Corporation Ltd, and was associated with the Srisailam Dam construction. He was a UN delegate, advisor to Afghanistan on water resources, and authored the book 'Nagarjunasagar – the EPIC of a Great Temple of Humanity'."
+      ]
+    },
+    {
+      "tag": "founder_secretary_subba_rao",
+      "patterns": [
+        "Who is the founder secretary of MVSR?",
+        "After whom is MVSR Engineering College named?",
+        "Tell me about Sri Maturi Venkata Subba Rao",
+        "Who started Matrusri Education Society?"
+      ],
+      "responses": [
+        "Sri Maturi Venkata Subba Rao (Born: Oct 1, 1920 | Died: 1992) is the legendary visionary after whom the college is named. Overcoming many early-life hardships, he started his career as an income tax practitioner. To promote culture and social welfare, he started 'Vignan Kala Kendram' (1961), the 'Matrusri' group (1975) which built one of Hyderabad's first residential complexes (Matrusri Apartments), and the Brahmin Students Hostel (1977) for poor students. Along with like-minded individuals, he established the 'Matrusri Education Society' in 1980 and started MVSR Engineering College in 1981."
+      ]
+    },
+    {
+      "tag": "college_chairman_profile",
+      "patterns": [
+        "Who is the chairman of MVSR Engineering College?",
+        "Tell me about Sri PVR Kashyap",
+        "What is the background of MVSR Chairman?",
+        "Chairman profile and achievements"
+      ],
+      "responses": [
+        "Sri P.V.R. Kashyap is the Chairman of MVSR Engineering College. He is an Electronics and Communications Engineer by training from Bangalore University and a second-generation entrepreneur with business interests in agriculture, automobile, foreign trade, and infrastructure sectors. His automobile distribution firm is one of the largest two-wheeler distributors for the Hero Group in India. He also acts as a mentor to many Indian start-ups."
+      ]
+    },
+    {
+      "tag": "chairman_family_lineage",
+      "patterns": [
+        "What is the family background of Chairman PVR Kashyap?",
+        "Is MVSR Chairman related to PV Narasimha Rao?",
+        "Tell me about the lineage of PVR Kashyap"
+      ],
+      "responses": [
+        "Sri P.V.R. Kashyap comes from an illustrious political family. His grandfather was the Late Shri PV Narasimha Rao, the former Prime Minister of India, and his father was Shri PV Rajeshwar Rao, who served as a Member of Parliament of India."
+      ]
+    },
+    {
+      "tag": "chairman_social_activities",
+      "patterns": [
+        "What social activities or foundations is the Chairman involved in?",
+        "Tell me about PV Narasimha Rao Foundation",
+        "Chairman's philanthropic work"
+      ],
+      "responses": [
+        "Sri P.V.R. Kashyap is the co-founder and General Secretary of the PV Narasimha Rao Foundation in Hyderabad, which focuses on healthcare (combating the fluorosis epidemic in Karimnagar), rural girl child education, and climate change training camps for school children. He is also closely associated with the Isha Foundation, promoting yoga, environment protection, and social awareness."
+      ]
+    },
+    {
+      "tag": "college_principal_profile",
+      "patterns": [
+        "Who is the principal of MVSR Engineering College?",
+        "Tell me about Dr Marthi Kameswara Rao",
+        "Who is the current Principal of MVSREC?",
+        "Principal email id and contact info"
+      ],
+      "responses": [
+        "Dr. Marthi Kameswara Rao is the Principal and a Professor in the Dept. of Civil Engineering at MVSR Engineering College. He joined the institution in 2017 and can be contacted via email at principal@mvsrec.edu.in."
+      ]
+    },
+    {
+      "tag": "principal_education_experience",
+      "patterns": [
+        "What are the qualifications of MVSR Principal?",
+        "How much experience does Dr M Kameswara Rao have?",
+        "Principal research interests and background"
+      ],
+      "responses": [
+        "Dr. M. Kameswara Rao has over 30 years of extensive teaching and administrative experience (working as Lecturer, Assistant Professor, Professor, and Principal). He graduated in Civil Engineering in 1989, completed his P.G. in Structural Engineering in 1994, and holds a Ph.D. from the prestigious IIT Bombay (2004). His specialized areas of interest include Structural Design, Finite Element Methods, Composite Structures, and High-Performance Concrete."
+      ]
+    },
+    {
+      "tag": "principal_research_achievements",
+      "patterns": [
+        "Tell me about Principal's research and papers",
+        "How many Ph.D. scholars did the Principal guide?",
+        "Professional memberships of MVSR Principal"
+      ],
+      "responses": [
+        "Dr. M. Kameswara Rao is a recognized research supervisor for JNTUH and KL University. He has guided 14 M.Tech theses and 1 Ph.D. scholar. He has published over 50 papers in highly reputed journals (like ASCE Journal of Engineering Mechanics and Composite Structures) as well as national/international conferences. He also reviewed 3 chapters in the 6th edition of the famous 'Prestressed Concrete' book by N. Krishna Raju. He is a Fellow of the Institution of Engineers (IEI), Fellow of the Indian Association of Structural Engineers (IAStrE), a Life Member of ISTE, and serves as the central coordinator for NAAC at MVSR."
+      ]
+    },
+    {
+      "tag": "matrusri_education_society",
+      "patterns": [
+        "What is Matrusri Education Society?",
+        "Who founded Matrusri Education Society?",
+        "Tell me about the society that started MVSR",
+        "Who are the founders of the society?"
+      ],
+      "responses": [
+        "Matrusri Education Society was founded in 1980 by a dedicated group of visionaries, philanthropists, and eminent professionals like industrialists, doctors, businessmen, administrators, and advocates. The key pioneers behind the society include Arshadharmasri Late Sri. Maturi Venkata Subba Rao (who served as the Founder Secretary) and Sri. Maturi Gopala Rao (the famous Architect of Nagarjunasagar Dam who served as the Founder Chairman)."
+      ]
+    },
+    {
+      "tag": "society_history_establishment",
+      "patterns": [
+        "Which was the first college established by Matrusri Education Society?",
+        "When did the society start MVSR Engineering College?",
+        "Where was MVSR initially started by the society?"
+      ],
+      "responses": [
+        "The very first institution established by the Matrusri Education Society was the Maturi Venkata Subba Rao Engineering College (MVSR) in 1981, which is currently located in a sprawling campus at Nadergul, Ranga Reddy District, Telangana."
+      ]
+    },
+    {
+      "tag": "society_vision",
+      "patterns": [
+        "What is the vision of Matrusri Education Society?",
+        "What is the main goal of the society?",
+        "Society vision and mission statements"
+      ],
+      "responses": [
+        "The vision of Matrusri Education Society is to contribute to the cause of education in the country by developing institutions that impart technical and management education of the highest standards, producing competent and socially responsible citizens."
+      ]
+    },
+    {
+      "tag": "society_mission",
+      "patterns": [
+        "What is the mission of Matrusri Education Society?",
+        "How does the society plan to improve education?",
+        "Core mission of Matrusri Education Society"
+      ],
+      "responses": [
+        "The mission of Matrusri Education Society is to create educational institutions of higher learning which impart adequate fundamental knowledge and skills to students in a climate conducive to an excellent teaching-learning process."
+      ]
+    },
+    {
+      "tag": "executive_committee_overview",
+      "patterns": [
+        "What is the executive council of Matrusri Education Society?",
+        "How are decisions made in Matrusri Education Society?",
+        "What is the tenure or term of the executive committee members?",
+        "Who heads the executive council of the society?"
+      ],
+      "responses": [
+        "The Executive Council of Matrusri Education Society is the pivotal decision-making body for all the colleges run by the Society. All members of the Society are usually members of the Executive Council. The term of the Office Bearers and Executive Committee (EC) members is 3 years. The council is systematically headed by a Chairman, two Vice-Chairmen, a Secretary, two Joint Secretaries, a Treasurer, and Committee Members."
+      ]
+    },
+    {
+      "tag": "executive_committee_office_bearers",
+      "patterns": [
+        "Who is the Secretary of Matrusri Education Society?",
+        "Who is the Vice Chairman or Treasurer of the college society?",
+        "List of main office bearers of MVSR society",
+        "Who is Dr KP Srinivas Rao or Dr K Seetha Ram Babu?"
+      ],
+      "responses": [
+        "The core office bearers of the Matrusri Education Society Executive Committee (2024-2027) are: 1. Chairman: Sri. P.V.R. Kashyap, 2. Vice Chairman-I: Dr. K. Seetha Ram Babu, 3. Vice Chairman-II: Sri. M. Krishna Kumar, 4. Secretary: Dr. K.P. Srinivas Rao, 5. Joint Secretary-I: Sri. M.S. Prabhakar, 6. Joint Secretary-II: Sri. R. Parthasarathi, and 7. Treasurer: Sri. Sudhakar Jupudi."
+      ]
+    },
+    {
+      "tag": "executive_committee_members_list",
+      "patterns": [
+        "Who are the executive committee members of MVSR?",
+        "List of EC members of Matrusri Education Society",
+        "Is Smt K Uma Devi or Sri T Jitendranath a member of the society?"
+      ],
+      "responses": [
+        "The Executive Committee Members of Matrusri Education Society for the 2024-2027 term include: Sri. T. Jitendranath, Dr. K. Radha Kishan Rao, Sri. M.V.S. Pavan Kumar, Smt. K. Uma Devi, Sri. A. Vasanth Kumar, Smt. M. Sagarika, Sri. K. Venkateswara Gupta, and Sri. K.V.R.K. Subrahmanyam."
+      ]
+    },
+    {
+      "tag": "governing_body_overview",
+      "patterns": [
+        "How is MVSR governed?",
+        "What is the Governing Body of MVSR Engineering College?",
+        "How are policy decisions made in MVSREC?",
+        "What are the sub-committees in MVSR administration?"
+      ],
+      "responses": [
+        "MVSR Engineering College is systematically governed by its Governing Body (GB) for long-term policy decisions, and the Executive Committee (EC) for managing day-to-day affairs. Additionally, 7 specific specialized Sub-committees conduct in-depth analysis of specific issues, which are later ratified or modified by the EC and Governing Body. The Governing Body meets at least once in six months to ratify actions taken by the college administration."
+      ]
+    },
+    {
+      "tag": "governing_body_management_members",
+      "patterns": [
+        "Who is the chairperson of MVSR Governing Body?",
+        "List the management positions in the Governing Body",
+        "Governing body composition from Matrusri Education Society"
+      ],
+      "responses": [
+        "The Governing Body of MVSR is chaired by Sri P.V.R. Kashyap (Chairman, MES). The management members include Dr. K. Seetha Ram Babu (Vice-Chairman-I), Dr. K.P. Srinivas Rao (Secretary), Sri R. Parthasaradhi (Joint Secretary-II), Sri Sudhakar Jupudi (Treasurer), Sri T. Jitendranath, and Dr. K. Radha Kishan Rao."
+      ]
+    },
+    {
+      "tag": "governing_body_academic_nominees",
+      "patterns": [
+        "Who is the University nominee in MVSR governing body?",
+        "Who is the state government nominee for MVSREC?",
+        "Who represents Osmania University or TSCHE in MVSR board?",
+        "Who is the Member Secretary of MVSR Governing Body?"
+      ],
+      "responses": [
+        "The Governing Body includes distinguished educationists, institutional heads, and government nominees: 1. University Nominee: Prof. R. Rajendra (Dean, CDC & Professor, Mechanical Engineering, OU). 2. Educationists: Dr. M. Kumar (Vice Chancellor, OU) and Dr. Sriram Venkatesh (Secretary, TSCHE). 3. State Government Nominee: Sri Ch.V. Krishna Rao (Principal, SGM Govt Polytechnic). 4. Institutional Representatives: Prof. J. Prasanna Kumar (Director of Admissions & Placements), Sri Ch. Seetharamaiah (AO - Legal), and Dr. Marthi Kameswara Rao (Principal of the college, serving as Member Secretary)."
+      ]
+    },
+    {
+      "tag": "civil_department_overview",
+      "patterns": [
+        "Tell me about Civil Engineering department in MVSR",
+        "When was Civil branch started in MVSREC?",
+        "What is the student intake for Civil Engineering?",
+        "Civil branch overview and courses"
+      ],
+      "responses": [
+        "The Department of Civil Engineering at MVSR Engineering College was established in 1981. Currently, it offers an Undergraduate B.E. program with an annual intake of 60 students and a Postgraduate M.E. in Structural Engineering (started in 2020) with an annual intake of 18 students."
+      ]
+    },
+    {
+      "tag": "civil_labs_library",
+      "patterns": [
+        "What are the lab facilities in Civil department?",
+        "Does Civil engineering have a separate library?",
+        "List of Civil Engineering laboratories"
+      ],
+      "responses": [
+        "The Civil Department features state-of-the-art laboratory facilities in Structural, Transportation, Geotechnical, Environmental Engineering, Geology, Surveying, and Hydraulics & Machinery, alongside a specialized Computer Applications lab. The department also maintains its own dedicated Department Library apart from the college's central library."
+      ]
+    },
+    {
+      "tag": "civil_faculty_qualifications",
+      "patterns": [
+        "How is the faculty in Civil engineering department?",
+        "How many PhD professors are there in Civil branch?",
+        "Civil branch faculty research background"
+      ],
+      "responses": [
+        "The Civil department has well-qualified and committed faculty. Eight (8) faculty members hold a Ph.D. from prestigious institutions, and another 8 faculty members are currently pursuing their Ph.D. programs. All other teaching staff are postgraduates from reputed university colleges."
+      ]
+    },
+    {
+      "tag": "civil_consultancy_mous",
+      "patterns": [
+        "Tell me about Civil department consultancy work",
+        "Does MVSR do GHMC quality control checking?",
+        "Does MVSR have MOUs with ISRO or NHAI?"
+      ],
+      "responses": [
+        "The Civil Department is highly active in research and consultancy. It is officially accorded recognition as a 3rd Party Quality Control Check by the Greater Hyderabad Municipal Corporation (GHMC) for testing, design verification, and certification. Additionally, the department has official Memorandums of Understanding (MOUs) with the National Highways Authority of India (NHAI) and ISRO."
+      ]
+    },
+    {
+      "tag": "civil_accreditation_ranks",
+      "patterns": [
+        "Is Civil engineering NBA accredited in MVSR?",
+        "University ranks of Civil department in MVSREC",
+        "When was Civil branch accredited?"
+      ],
+      "responses": [
+        "The B.E. Civil Engineering program is highly recognized and has been provisionally accredited by the National Board of Accreditation (NBA) multiple times: in 2002, 2007, 2013, 2018, and recently for three years effective from June 15, 2022. Historically, its students consistently secure top 10 university ranks in Osmania University, including bagged 1st ranks during A.Y. 1994–95 and 1995–96."
+      ]
+    },
+    {
+      "tag": "civil_vision_mission",
+      "patterns": [
+        "What is the vision and mission of Civil department?",
+        "Core objectives of Civil engineering branch",
+        "Civil department mission statements"
+      ],
+      "responses": [
+        "Vision: To nurture the Civil Engineering student fraternity and focus in right areas to contribute to the nation's growth by providing talented and technically competent professionals. Mission: To produce an engineer who can adopt an integrated approach to various problems in Civil Engineering and judiciously use latest research, knowledge, and technology to benefit the society at large."
+      ]
+    },
+    {
+      "tag": "civil_peos_pspos",
+      "patterns": [
+        "What are the PEOs or PSOs of Civil branch?",
+        "Program Educational Objectives of B.E. Civil",
+        "Civil engineering specific outcomes"
+      ],
+      "responses": [
+        "The B.E. Civil program defines 4 PEOs focusing on establishing a strong foundation in math & basic sciences, developing contemporary engineering professional skills, enhancing communication for teamwork, and cultivating ethical lifelong learning. Its Program Specific Outcomes (PSPOs) train students to plan, analyze, and design structural components using modern software, and explore futuristic engineering approaches for high industry compatibility."
+      ]
+    },
+    {
+      "tag": "civil_department_hod",
+      "patterns": [
+        "Who is the HOD of Civil Engineering in MVSR?",
+        "Tell me about Dr Shiva Chandra Vaddiraju",
+        "Who is the current Civil branch Head?",
+        "Civil HOD email id and contact details"
+      ],
+      "responses": [
+        "Dr. Shiva Chandra Vaddiraju is the Associate Professor and Head of the Department of Civil Engineering at MVSR Engineering College (assumed charge on May 28, 2025). You can contact him via email at hod_civil@mvsrec.edu.in."
+      ]
+    },
+    {
+      "tag": "civil_hod_education_roles",
+      "patterns": [
+        "What are the qualifications of Civil HOD?",
+        "What institutional roles does Dr Shiva Chandra Vaddiraju hold?",
+        "Where did MVSR Civil HOD complete his PhD?"
+      ],
+      "responses": [
+        "Dr. Shiva Chandra Vaddiraju has over two decades of rich experience across teaching, research, and industry. He holds a B.Tech from Kakatiya University, an M.Tech in Remote Sensing & GIS from NIT Warangal, and a Ph.D. in Civil Engineering from NIT Andhra Pradesh. In addition to being the Civil HOD, he holds key institutional roles as the NBA Coordinator and IQAC Coordinator for the entire college."
+      ]
+    },
+    {
+      "tag": "civil_hod_research_isro",
+      "patterns": [
+        "What are the research interests of Civil HOD?",
+        "Tell me about Dr Shiva Chandra's research papers and ISRO programs",
+        "Geospatial and Remote Sensing expertise in MVSR"
+      ],
+      "responses": [
+        "Dr. Vaddiraju's research interests span Remote Sensing, GIS, Urban Hydrology, Environmental Monitoring, and Water Resources, focusing on integrating geospatial technologies and machine learning models. He has published over 30 research papers in reputed SCIE/Scopus journals and reviews for 18 international journals (including serving as a Guest Editor for Springer's Environmental Science and Pollution Research). He actively coordinates IIRS-ISRO outreach programs, having successfully organized over 20 training programs, national workshops, and FDPs."
+      ]
+    },
+    {
+      "tag": "civil_semester_1_syllabus",
+      "patterns": [
+        "What is the syllabus for Civil 1st semester?",
+        "MVSR Civil Sem 1 subjects and units",
+        "Civil Engineering 1st sem course structure"
+      ],
+      "responses": [
+        "Civil Engineering Semester I covers fundamental foundation subjects: \n- Mathematics-I: Unit 1: Calculus, Unit 2: Linear Algebra, Unit 3: Multivariable Calculus (Differentiation), Unit 4: Sequence & Series, Unit 5: Vector Calculus.\n- Engineering Physics: Unit 1: Wave Optics, Unit 2: Quantum Mechanics, Unit 3: Semiconductor Physics, Unit 4: Lasers & Holography, Unit 5: Optical Fibers."
+      ]
+    },
+    {
+      "tag": "civil_semester_2_syllabus",
+      "patterns": [
+        "What is the syllabus for Civil 2nd semester?",
+        "MVSR Civil Sem 2 subjects and units list",
+        "Civil 1st year 2nd sem topics"
+      ],
+      "responses": [
+        "Civil Engineering Semester II focuses on core engineering baselines: \n- Engineering Chemistry: Unit 1: Water Chemistry & Treatment, Unit 2: Electrochemistry & Corrosion, Unit 3: Polymeric Materials, Unit 4: Engineering Fuels, Unit 5: Advanced Energy Sources.\n- Basic Electrical Engineering: Unit 1: DC Circuits, Unit 2: AC Circuits, Unit 3: Transformers, Unit 4: Electrical Machines, Unit 5: Electrical Installations.\n- Programming for Problem Solving: Unit 1: Basics of C, Unit 2: Conditionals & Loops, Unit 3: Arrays & Functions, Unit 4: Pointers & Structures, Unit 5: File Handling."
+      ]
+    },
+    {
+      "tag": "civil_semester_3_syllabus",
+      "patterns": [
+        "What is the syllabus for Civil 3rd semester?",
+        "MVSR Civil Sem 3 subjects and units",
+        "Civil 2nd year 1st sem curriculum"
+      ],
+      "responses": [
+        "Civil Engineering Semester III introduces core structural concepts: \n- Strength of Materials: Unit 1: Simple Stresses & Strains, Unit 2: Shear Force & Bending Moment, Unit 3: Flexural & Shear Stresses, Unit 4: Torsion of Shafts, Unit 5: Deflection of Beams.\n- Fluid Mechanics: Unit 1: Fluid Properties, Unit 2: Fluid Kinematics & Dynamics, Unit 3: Flow Through Pipes, Unit 4: Boundary Layer Theory, Unit 5: Hydraulic Machines.\n- Engineering Geology: Unit 1: Physical Geology, Unit 2: Mineralogy & Petrology, Unit 3: Structural Geology, Unit 4: Geological Investigations, Unit 5: Environmental Geology."
+      ]
+    },
+    {
+      "tag": "civil_semester_4_syllabus",
+      "patterns": [
+        "What is the syllabus for Civil 4th semester?",
+        "MVSR Civil Sem 4 subjects list and units",
+        "Civil 2nd year 2nd sem topics"
+      ],
+      "responses": [
+        "Civil Engineering Semester IV covers advanced core modules: \n- Surveying & Geomatics: Unit 1: Fundamental Surveying, Unit 2: Levelling & Contouring, Unit 3: Theodolite & Curves, Unit 4: Modern Surveying Systems (Total Station), Unit 5: Photogrammetry & GIS.\n- Concrete Technology: Unit 1: Cement & Aggregates Chemistry, Unit 2: Fresh Concrete, Unit 3: Hardened Concrete, Unit 4: Concrete Mix Design, Unit 5: Special Concretes.\n- Structural Analysis-I: Unit 1: Virtual Work Methods, Unit 2: Energy Theorems, Unit 3: Influence Lines, Unit 4: Moving Loads, Unit 5: Indeterminate Beams."
+      ]
+    },
+    {
+      "tag": "civil_semester_5_syllabus",
+      "patterns": [
+        "What is the syllabus for Civil 5th semester?",
+        "MVSR Civil Sem 5 subjects and units",
+        "Civil 3rd year 1st sem design subjects"
+      ],
+      "responses": [
+        "Civil Engineering Semester V focuses on core infrastructure designs: \n- Design of Reinforced Concrete Structures (RCS): Unit 1: Limit State Design, Unit 2: Singly & Doubly Reinforced Beams, Unit 3: One-way & Two-way Slabs, Unit 4: Short & Long Columns, Unit 5: Isolated Footings.\n- Geotechnical Engineering: Unit 1: Soil Properties, Unit 2: Permeability & Seepage, Unit 3: Consolidation, Unit 4: Shear Strength, Unit 5: Earth Pressures.\n- Environmental Engineering: Unit 1: Water Demand, Unit 2: Purification Processes, Unit 3: Sewage Treatment, Unit 4: STP Layouts, Unit 5: Air Pollution & Solid Waste."
+      ]
+    },
+    {
+      "tag": "civil_semester_6_syllabus",
+      "patterns": [
+        "What is the syllabus for Civil 6th semester?",
+        "MVSR Civil Sem 6 topics and units structure",
+        "Civil 3rd year 2nd sem curriculum"
+      ],
+      "responses": [
+        "Civil Engineering Semester VI expands into management and networks: \n- Structural Analysis-II: Unit 1: Slope Deflection Method, Unit 2: Moment Distribution Method, Unit 3: Kani's Method, Unit 4: Matrix Methods, Unit 5: Plastic Analysis.\n- Transportation Engineering: Unit 1: Highway Planning & Alignment, Unit 2: Geometric Design, Unit 3: Pavement Materials, Unit 4: Traffic Engineering, Unit 5: Railway & Airport Engineering.\n- Water Resources Engineering: Unit 1: Hydrology & Precipitation, Unit 2: Runoff & Hydrographs, Unit 3: Groundwater Hydrology, Unit 4: Irrigation Methods, Unit 5: Canals & Weirs."
+      ]
+    },
+    {
+      "tag": "civil_semester_7_syllabus",
+      "patterns": [
+        "What is the syllabus for Civil 7th semester?",
+        "MVSR Civil Sem 7 subjects units list",
+        "Civil final year 1st sem topics"
+      ],
+      "responses": [
+        "Civil Engineering Semester VII hits advanced enterprise engineering tracks: \n- Design of Steel Structures: Unit 1: Bolted & Welded Connections, Unit 2: Tension Members, Unit 3: Compression Members, Unit 4: Flexural Members (Beams), Unit 5: Roof Trusses.\n- Estimation, Costing & Valuation: Unit 1: Quantity Estimation, Unit 2: Rate Analysis, Unit 3: Detailed Specifications, Unit 4: Building Valuation, Unit 5: Contracts & Tenders.\n- Professional Electives: Advanced Foundation Engineering, Structural Dynamics, Pre-stressed Concrete systems."
+      ]
+    },
+    {
+      "tag": "civil_semester_8_syllabus",
+      "patterns": [
+        "What is the syllabus for Civil 8th semester?",
+        "MVSR Civil Sem 8 subjects and electives",
+        "Civil final semester main project details"
+      ],
+      "responses": [
+        "Civil Engineering Semester VIII focuses on specialization, execution, and industry launch: \n- Construction Management & PERT/CPM: Unit 1: Project Planning, Unit 2: Network Techniques (PERT/CPM), Unit 3: Resource Scheduling, Unit 4: Quality & Safety Control, Unit 5: Construction Equipment Engineering.\n- Open Electives & Main Project: Industry specialized technical seminars, comprehensive viva-voce evaluation, and Full Phase-II Main Project Work execution."
+      ]
+    },
+    {
+      "tag": "cse_department_overview",
+      "patterns": [
+        "Tell me about CSE department in MVSR",
+        "When was Computer Science Engineering started in MVSREC?",
+        "List all the computer science specialization branches in MVSR",
+        "CSE department details and highlights"
+      ],
+      "responses": [
+        "The Department of Computer Science and Engineering (CSE) at MVSR Engineering College was established in 1985. It is supported by a team of highly qualified, dedicated, and experienced staff, and regularly organizes guest lectures featuring expert industry speakers and academicians."
+      ]
+    },
+    {
+      "tag": "cse_branches_intake",
+      "patterns": [
+        "What is the intake for BE CSE in MVSR?",
+        "How many seats are there in CSE AI ML or Data Science?",
+        "What is the intake for CSIT and IoT branches?",
+        "M.Tech CSE intake seats count"
+      ],
+      "responses": [
+        "The CSE Department cluster features a massive specialized annual seat intake across multiple modern computing tracks: 1. B.E. CSE (Core): 240 seats, 2. B.E. CSE (AI & ML): 60 seats, 3. B.E. CSE (Data Science): 60 seats, 4. B.E. CSE (IoT, Cyber Security & Blockchain - IoT-CS-BcT): 60 seats, 5. B.E. Computer Science and Information Technology (CSIT): 60 seats, and 6. M.Tech (CSE): 18 seats."
+      ]
+    },
+    {
+      "tag": "cse_accreditation_status",
+      "patterns": [
+        "Is MVSR CSE NBA accredited?",
+        "When was CSE branch accredited by NBA?",
+        "What is the accreditation validity for Computer Science department?"
+      ],
+      "responses": [
+        "Yes, the B.E. Computer Science and Engineering (CSE) course at MVSR Engineering College is provisionally accredited by the National Board of Accreditation (NBA) for a period of three years, which came into effect from June 15, 2022."
+      ]
+    },
+    {
+      "tag": "cse_academic_modules_blogs",
+      "patterns": [
+        "Where can I find CSE department blogs or event reports?",
+        "Does CSE department have research and development cell?",
+        "Tell me about teaching learning innovations in MVSR CSE"
+      ],
+      "responses": [
+        "The CSE department manages continuous student development nodes including dedicated Department Blogs, active Research and Development (R&D) hubs, Innovation in Teaching-Learning processes, and schedules regular national technical CSE Events and Guest Lectures."
+      ]
+    },
+    {
+      "tag": "civil_faculty_professors_senior",
+      "patterns": [
+        "Who are the senior professors in Civil Engineering?",
+        "Tell me about Civil engineering regular professors",
+        "List of Associate Professors in Civil branch"
+      ],
+      "responses": [
+        "The Civil Department features experienced senior academicians: 1. Dr. C.S.V. Subrahmanya Kumar (Professor), 2. Dr. G. Srinivasa Rao (Associate Professor - Water Resources), 3. Dr. R. Sandhya Rani (Associate Professor - Geotechnical Engineering), 4. Mr. R. Prashanth Kumar (Associate Professor - Structural Engineering), 5. Mrs. Saroj Mini (Associate Professor), and 6. Mr. K. Raghavendhar (Associate Professor - Offshore Engineering)."
+      ]
+    },
+    {
+      "tag": "civil_faculty_assistant_professors",
+      "patterns": [
+        "Who are the Assistant Professors in Civil department?",
+        "List the teaching staff of Civil engineering branch",
+        "Who teaches structures or environment in Civil engineering?"
+      ],
+      "responses": [
+        "The assistant professors panel includes: Dr. A. Manjunath (Geology/Water Resources), Mrs. G. Padmaja (Geo-Informatics/Surveying), Mr. A. Sanjay Kumar (Environmental Studies), Mrs. Roopa Kolan (Structures), Mrs. V.P. Vijaya Lakshmi (Structures), Mr. K. Ravi Sekhar (Water Resources), Ms. S. Swathi (Structures), Mrs. Swetha Kaushik (Transportation), Mrs. K. Swetha (Structures), Dr. Narendra Goud (Transportation), Mr. S. Praveen (Infrastructure), Mr. T. Naveen Kumar (Structures), Mrs. Shilpa Mishra (Environmental), Mr. T. Aditya Sharma, and Dr. Thanikella Vijayasri (PostDoc from IISc Bangalore)."
+      ]
+    },
+    {
+      "tag": "civil_non_teaching_staff",
+      "patterns": [
+        "Who is the non-teaching staff in Civil engineering?",
+        "List of lab assistants in Civil department",
+        "Who manages Civil engineering laboratories?"
+      ],
+      "responses": [
+        "The supporting technical and non-teaching staff for Civil labs includes: Lab Assistants (Mrs. A.V.P. Srilatha, Mr. A. Vinod Kumar, Mr. J.Naveen Kumar, Ms. P. Mounika), Technical Specialists (Mr. V. Sridhar Rao - Tech I, Mr. M. Naveen - Tech III), Assistant Programmer (Mrs. M. Lakshmi Narmada), Network Administrator (Mr. N. Naresh Kumar), and Attenders (Mr. M. Rajesh Reddy, Mr. T. Krishna, Mrs. K. Neelamma, Mr. J. Satyanarayana, Mr. Narsimha Rao)."
+      ]
+    },
+    {
+      "tag": "professional_bodies_overview",
+      "patterns": [
+        "What are the professional bodies in MVSR?",
+        "List of professional societies affiliated with MVSREC",
+        "Which technical societies can a student join in MVSR?"
+      ],
+      "responses": [
+        "MVSR Engineering College works closely with leading national and international professional bodies across all engineering disciplines. Students have complete freedom to join multiple professional bodies based on their fields of interest to stay updated with modern tech and industry trends."
+      ]
+    },
+    {
+      "tag": "professional_bodies_list_computing_circuit",
+      "patterns": [
+        "Tell me about IEEE or CSI in MVSR",
+        "Does the college have ACM or IETE chapters?",
+        "Computer science and electronics professional societies list"
+      ],
+      "responses": [
+        "For computing and circuit branches, MVSR hosts prominent global and national chapters: 1. IEEE (Institute of Electrical and Electronics Engineers), 2. CSI (Computer Society of India - national body), 3. ACM (Association for Computing Machinery - world's largest scientific computing society), and 4. IETE (Institution of Electronics and Telecommunication Engineers)."
+      ]
+    },
+    {
+      "tag": "professional_bodies_core_branches",
+      "patterns": [
+        "What professional bodies are there for Civil, Mechanical, and Automobile engineering?",
+        "Tell me about IEI, ISTE, or SAEINDIA in MVSR",
+        "Is there a welding or instrumentation society in college?"
+      ],
+      "responses": [
+        "For core disciplines and technical education, the college features: 1. IEI (The Institution of Engineers India - hosting Civil Engineering Student Chapters and Institutional Life Membership), 2. ISTE (Indian Society for Technical Education), 3. IIW-India (The Indian Institute of Welding), 4. ISOI (Society of Instrumentation Professionals, headquartered at IISc Bangalore), and 5. SAEINDIA (Society of Automotive Engineers India for mobility technology)."
+      ]
+    },
+    {
+      "tag": "professional_bodies_management_thub",
+      "patterns": [
+        "Does MVSR have a tie-up with T-Hub?",
+        "Tell me about HMA membership in MVSR",
+        "Startup incubators or management associations linked with college"
+      ],
+      "responses": [
+        "Yes, MVSR is strongly integrated with the startup and management ecosystem: 1. T-Hub: A premier public-private partnership startup incubator headquartered in Hyderabad. 2. HMA (Hyderabad Management Association): Affiliated with AIMA New Delhi, focused on professional management development in Telangana."
+      ]
+    },
+    {
+      "tag": "professional_bodies_student_benefits",
+      "patterns": [
+        "What are the benefits of joining a professional body in MVSR?",
+        "Why should I get an IEEE or CSI membership?",
+        "How do professional societies help in placements or CV building?"
+      ],
+      "responses": [
+        "Joining a professional body provides 5 massive advantages for MVSR students: 1. Professional Recognition as a qualified engineer, 2. Continuous Professional Development through discounted training and technical workshops, 3. Leadership Development by volunteering for event organization and committees, 4. Vast Networking opportunities with industry experts, and 5. Direct access to exclusive Job Opportunities, recruitment broadcasts, and consultancies."
+      ]
+    },
+    {
+      "tag": "cse_department_hod",
+      "patterns": [
+        "Who is the HOD of Computer Science Engineering in MVSR?",
+        "Tell me about Dr Akhil Khare",
+        "Who is the current CSE branch Head in MVSREC?",
+        "CSE HOD contact details and email id"
+      ],
+      "responses": [
+        "Dr. Akhil Khare is a Professor and the Head of the Department of Computer Science & Engineering (CSE) at MVSR Engineering College. For official academic or departmental matters, you can contact him directly via email at hod_cse@mvsrec.edu.in."
+      ]
+    },
+    {
+      "tag": "cse_hod_experience_research",
+      "patterns": [
+        "What is the research background of CSE HOD?",
+        "How many patents or papers does Dr Akhil Khare have?",
+        "What are the areas of specialization of MVSR CSE HOD?"
+      ],
+      "responses": [
+        "Dr. Akhil Khare has more than 20 years of rich academic and research experience. His core areas of specialization encompass Computer Networks, Internet of Things (IoT), and Artificial Intelligence (AI). An accomplished researcher, he has published over 60 research papers in reputed international journals and conferences, and holds 6 patents along with 12 registered copyrights."
+      ]
+    },
+    {
+      "tag": "cse_hod_leadership_vision",
+      "patterns": [
+        "What is the focus of CSE department under Dr Akhil Khare's leadership?",
+        "Outcome based education in MVSR CSE department"
+      ],
+      "responses": [
+        "Under Dr. Akhil Khare's leadership, the CSE department actively promotes research, innovation, and Outcome-Based Education (OBE). The department maintains a strong focus on academic excellence, industry-oriented learning frameworks, and continuous quality improvement across all computing streams."
+      ]
+    },
+    {
+      "tag": "cse_faculty_professors_senior",
+      "patterns": [
+        "Who are the senior professors in CSE department?",
+        "List of professors and associate professors in computer science engineering",
+        "Senior teaching faculty of MVSR CSE"
+      ],
+      "responses": [
+        "The CSE department's senior academic leadership includes: Dr. Akhil Khare (Professor & HOD), Dr. Prasanta Kumar Sahoo (Professor), Dr. Ch. Samson (Professor), Dr. A. Vasanth Kumar (Associate Professor), Dr. T. Sujanavan (Associate Professor), Mrs. B. Saritha (Associate Professor), and Mr. V. Venkat (Associate Professor)."
+      ]
+    },
+    {
+      "tag": "cse_faculty_assistant_professors",
+      "patterns": [
+        "Who are the assistant professors in CSE branch?",
+        "List of computer science engineering teachers in MVSR",
+        "CSE department teaching staff profiles"
+      ],
+      "responses": [
+        "The Assistant Professors panel for CSE includes: Mr. K. Murali Krishna, Mrs. M. Anupama, Mr. M. Sreehari, Mrs. S. Rupa, Mrs. K. Pramila, Mr. T. Srikanth, Mrs. D. Haritha, Mr. P. Subhash, Mrs. Y. K. Durga Devi, Mrs. G. Jyothi, Mrs. P. Amrutha, Mr. G. S. Sravan Kumar, Mrs. S. Shanthi, Mrs. K. Swathi, Mr. J. Shiva Ramakrishna, Mrs. T. Lakshmi, and Mr. K. Gautham Rao."
+      ]
+    },
+    {
+      "tag": "cse_technical_non_teaching_staff",
+      "patterns": [
+        "Who are the lab assistants or programmers in CSE?",
+        "Non teaching staff details for computer science department",
+        "Who handles CSE lab networks and system administration?"
+      ],
+      "responses": [
+        "The technical and non-teaching support team managing CSE computing infrastructure includes: 1. Assistant Programmers: Mrs. V. Saritha and Mrs. M. Lakshmi Narmada. 2. Lab Assistants / Technicians: Mr. V. Venkat (Tech I), Mr. N. Naresh Kumar (Network Admin), and Mrs. P. Mounika. 3. Department Attenders: Mr. M. Rajesh Reddy and Mrs. K. Neelamma."
+      ]
+    },
+    {
+      "tag": "cse_semester_1_2_complete_subjects",
+      "patterns": [
+        "Give me the full list of subjects for CSE 1st year",
+        "What are all the subjects in CSE Sem 1 and Sem 2?",
+        "MVSREC Computer Science 1st year curriculum structure"
+      ],
+      "responses": [
+        "CSE 1st Year covers fundamental engineering subjects across 2 Semesters:\n- Semester I: Mathematics-I, Engineering Physics, Basic Electrical Engineering, Engineering Graphics & Design, and basic science laboratories.\n- Semester II: Mathematics-II, Engineering Chemistry, Programming for Problem Solving (C), English, and Engineering Workshop practical models."
+      ]
+    },
+    {
+      "tag": "cse_semester_3_complete_subjects",
+      "patterns": [
+        "What are all the subjects in CSE 3rd semester?",
+        "Complete subject list for CSE 2nd year 1st sem",
+        "CSE sem 3 theory subjects and labs blueprint"
+      ],
+      "responses": [
+        "CSE Semester III covers 6 core Theory subjects and 2 functional Labs:\n- Theory: 1. Mathematics-III, 2. Data Structures Using C++, 3. Discrete Structures, 4. Logic and Switching Theory (Digital Electronics), 5. Computer Organization & Architecture (COA), 6. Basic Electronics.\n- Practicals: Data Structures Lab Using C++, Basic Electronics Laboratory."
+      ]
+    },
+    {
+      "tag": "cse_semester_4_complete_subjects",
+      "patterns": [
+        "What are all the subjects in CSE 4th semester?",
+        "Complete subject list for CSE 2nd year 2nd sem",
+        "CSE sem 4 systems and languages curriculum"
+      ],
+      "responses": [
+        "CSE Semester IV introduces advanced engineering tracks with 6 Theory subjects and 2 Labs:\n- Theory: 1. Mathematics-IV, 2. Object Oriented Programming Using Java, 3. Microprocessors and Interfacing, 4. Principles of Programming Languages, 5. Electrical Circuits and Machines, 6. Environmental Studies.\n- Practicals: Java Programming Lab, Microprocessors Laboratory."
+      ]
+    },
+    {
+      "tag": "cse_semester_5_complete_subjects",
+      "patterns": [
+        "What are all the subjects in CSE 5th semester?",
+        "Complete subject list for CSE 3rd year 1st sem",
+        "CSE sem 5 core systems subjects database"
+      ],
+      "responses": [
+        "CSE Semester V features 6 structural computing Theory subjects and 3 Labs:\n- Theory: 1. Database Management Systems (DBMS), 2. Operating Systems (OS), 3. Automata, Languages and Computation (FLAT), 4. Software Engineering, 5. Managerial Economics and Accountancy, 6. Data Communications.\n- Practicals: Database Systems Lab, Operating Systems Lab, Mini Project Evaluation Node."
+      ]
+    },
+    {
+      "tag": "cse_semester_6_complete_subjects",
+      "patterns": [
+        "What are all the subjects in CSE 6th semester?",
+        "Complete subject list for CSE 3rd year 2nd sem",
+        "CSE sem 6 algorithmic networks curriculum"
+      ],
+      "responses": [
+        "CSE Semester VI expands into algorithmic layers and frameworks with 5 Theory subjects and 3 Labs:\n- Theory: 1. Web Programming & Services, 2. Compiler Construction, 3. Design & Analysis of Algorithms (DAA), 4. Object Oriented System Development, 5. Computer Networks.\n- Practicals: Web Programming & Networking Lab, Object Oriented System Development Lab, Compiler Construction Lab, Mini Project Phase."
+      ]
+    },
+    {
+      "tag": "cse_semester_7_complete_subjects",
+      "patterns": [
+        "What are all the subjects in CSE 7th semester?",
+        "Complete subject list for CSE 4th year 1st sem",
+        "CSE final year sem 7 computing tracks"
+      ],
+      "responses": [
+        "CSE Semester VII focuses on intelligence networks, architectures, and professional core electives:\n- Theory: 1. Distributed Systems, 2. Artificial Intelligence, 3. Information Security, 4. Principles & Applications of Embedded Systems.\n- Electives (Elective-I Choose One): Software Project Management, Computer Graphics, Image Processing, Adhoc and Sensor Networks, Soft Computing, Mobile Computing.\n- Practicals: Distributed Systems Lab, Embedded Systems Lab, Project Seminar Presentation Node."
+      ]
+    },
+    {
+      "tag": "cse_semester_8_complete_subjects",
+      "patterns": [
+        "What are all the subjects in CSE 8th semester?",
+        "Complete subject list for CSE 4th year 2nd sem",
+        "CSE final semester analytics models and main project"
+      ],
+      "responses": [
+        "CSE Semester VIII completes graduation metrics via advanced data tracks and multiple electives:\n- Theory: 1. Data Mining.\n- Elective-II: Simulation & Modeling, Operations Research, Software Quality and Testing, Information Storage and Management, Human Computer Interaction, Software Reuse Techniques, Entrepreneurship.\n- Elective-III: Information Retrieval Systems, Semantic Web, Intellectual Property Rights, Advanced Databases, Multimedia Systems, Cloud Computing, Disaster Management.\n- Practicals: Data Mining Lab, Technical Seminar, and Full Phase Capstone Project Work Execution."
+      ]
+    },
+    {
+      "tag": "ece_department_overview",
+      "patterns": [
+        "Tell me about ECE department in MVSR",
+        "When was Electronics and Communication branch started in MVSREC?",
+        "ECE department milestones and highlights"
+      ],
+      "responses": [
+        "The Department of Electronics and Communication Engineering (ECE) at MVSR Engineering College was established in 1981. It features highly experienced faculty, a well-stacked department library, and holds a strong record of industrial research including successfully completing three prestigious consultancy projects from DRDO."
+      ]
+    },
+    {
+      "tag": "ece_intake_accreditation",
+      "patterns": [
+        "What is the intake for ECE branch in MVSR?",
+        "Is ECE accredited by NBA?",
+        "How many seats are there in ECE UG and PG?"
+      ],
+      "responses": [
+        "The ECE department has an annual intake of 180 seats for the Undergraduate (B.E.) program and 18 seats for Postgraduate (M.E.) courses. Highlighting its academic standards, the ECE department has been accredited by the National Board of Accreditation (NBA) three times, and MVSR is an institutional member of IETE."
+      ]
+    },
+    {
+      "tag": "ece_labs_modrobs",
+      "patterns": [
+        "What laboratories are there in ECE department?",
+        "List of ECE labs in MVSR",
+        "Tell me about MODROBS funding in MVSR ECE"
+      ],
+      "responses": [
+        "The department features fully advanced labs, including: Electronic & Automation, Analog & Digital Communication, DSP Lab, Microwave Lab, Microprocessor & Microcontroller Lab, Linear & Digital IC Lab, PCB Lab, and a dedicated PG Design & Simulation Lab. Facilities are highly augmented through four MODROBS projects sanctioned by AICTE."
+      ]
+    },
+    {
+      "tag": "ece_vision_mission_goals",
+      "patterns": [
+        "What is the vision and mission of ECE branch?",
+        "Short term and long term goals of MVSR ECE"
+      ],
+      "responses": [
+        "Vision: Impart technical education of highest standards in ECE to produce technically competent engineers. Short-Range Goals focus on continuous lab updates, effective teaching for top results, and student training for competitive exams. Long-Range Goals include launching advanced PG modules, upgrading R&D infrastructure with global professional bodies, and establishing ECE centers as recognized study hubs."
+      ]
+    },
+    {
+      "tag": "ece_semester_1_2_complete_subjects",
+      "patterns": [
+        "Give me the full list of subjects for ECE 1st year",
+        "What are all the subjects in ECE Sem 1 and Sem 2?"
+      ],
+      "responses": [
+        "ECE 1st Year consists of standard basic science and fundamental tracks:\n- Semester I: Mathematics-I, Engineering Physics, Basic Electrical Engineering, Engineering Graphics & Design, and practical labs.\n- Semester II: Mathematics-II, Engineering Chemistry, Programming for Problem Solving (C), English, and Engineering Workshop configurations."
+      ]
+    },
+    {
+      "tag": "ece_semester_3_complete_subjects",
+      "patterns": [
+        "What are all the subjects in ECE 3rd semester?",
+        "Complete subject list for ECE 2nd year 1st sem",
+        "ECE sem 3 theory and labs structural dataset"
+      ],
+      "responses": [
+        "ECE Semester III covers 6 Theory subjects and 2 core Labs:\n- Theory: 1. Electronic Devices and Circuits (EDC), 2. Digital System Design (DSD), 3. Signals and Systems, 4. Network Theory, 5. Mathematics-III (Transform Calculus), 6. Elements of Mechanical Engineering.\n- Practicals: Electronic Devices and Circuits Lab, Digital System Design Laboratory.",
+        "ECE Semester III introduces core hardware and circuit theories:\n- Theory: 1. Transform Calculus (Mathematics-III), 2. Electronic Devices and Circuits (EDC), 3. Digital System Design (DSD), 4. Signals and Systems, 5. Network Theory, 6. Elements of Mechanical Engineering.\n- Labs / Practicals: 7. Electronic Devices and Circuits Lab, 8. Digital System Design Lab, 9. Basic Electronics Lab."
+      ]
+    },
+    {
+      "tag": "ece_semester_4_complete_subjects",
+      "patterns": [
+        "What are all the subjects in ECE 4th semester?",
+        "Complete subject list for ECE 2nd year 2nd sem",
+        "ECE sem 4 processing and analog curriculum systems"
+      ],
+      "responses": [
+        "ECE Semester IV expands into communications and circuit processing blocks:\n- Theory: 1. Analog Circuits, 2. Electromagnetic Theory & Transmission Lines (EMTL), 3. Analog Communication, 4. Probability Theory and Stochastic Processes (PTSP), 5. Linear Control Systems, 6. Environmental Studies.\n- Practicals: Analog Circuits Lab, Analog Communication Laboratory.",
+        "ECE Semester IV covers advanced analog transmission and mathematical models:\n- Theory: 1. Mathematical Transforms and Probability Theory, 2. Analog Circuits, 3. Electromagnetic Theory & Transmission Lines (EMTL), 4. Analog Communication, 5. Linear Control Systems, 6. Environmental Science.\n- Labs / Practicals: 7. Analog Circuits Lab, 8. Analog Communication Lab, 9. Control Systems Lab."
+      ]
+    },
+    {
+      "tag": "ece_semester_5_complete_subjects",
+      "patterns": [
+        "What are all the subjects in ECE 5th semester?",
+        "Complete subject list for ECE 3rd year 1st sem",
+        "ECE sem 5 digital architectures and processors list"
+      ],
+      "responses": [
+        "ECE Semester V shifts gears into core processors and systems architectures:\n- Theory: 1. Linear Integrated Circuits (LIC), 2. Digital Communication, 3. Microprocessors and Microcontrollers (MPMC), 4. Antenna and Wave Propagation (AWP), 5. Digital System Design using Verilog, 6. Managerial Economics & Accountancy.\n- Practicals: Linear Integrated Circuits Lab, Microprocessors & Microcontrollers Lab, Digital Communication Lab.",
+        "ECE Semester V transitions completely into integrated digital engineering:\n- Theory: 1. Linear Integrated Circuits (LIC), 2. Digital Communication, 3. Microprocessors and Microcontrollers (MPMC), 4. Antenna and Wave Propagation (AWP), 5. Digital System Design using Verilog, 6. Managerial Economics & Accountancy.\n- Practicals: 7. Linear Integrated Circuits Lab, 8. Microprocessors & Microcontrollers Lab, 9. Digital Communication Lab."
+      ]
+    },
+    {
+      "tag": "ece_semester_6_complete_subjects",
+      "patterns": [
+        "What are all the subjects in ECE 6th semester?",
+        "Complete subject list for ECE 3rd year 2nd sem",
+        "ECE sem 6 core processing and electives track"
+      ],
+      "responses": [
+        "ECE Semester VI introduces complex algorithmic and high frequency hardware tracks:\n- Theory: 1. Digital Signal Processing (DSP), 2. Microwave Engineering & Radar, 3. Computer Organization & Architecture, 4. Professional Elective-I (VHDL / VLSI Design baselines), 5. Open Elective-I.\n- Practicals: Digital Signal Processing Lab, Microwave Engineering Lab, Mini Project Phase evaluation.",
+        "ECE Semester VI features high-frequency processing networks and elective entry fields:\n- Theory: 1. Digital Signal Processing (DSP), 2. Microwave Engineering & Radar, 3. Computer Organization & Architecture (COA).\n- Professional Elective-I (Choose One): Digital Image Processing, Principles of Embedded Systems, Electronic Instrumentation.\n- Open Elective-I (Choose One): Non-Conventional Energy Sources, Cyber Security, Intellectual Property Rights.\n- Practicals: 4. Digital Signal Processing Lab, 5. Microwave Engineering Lab, 6. Mini Project Node."
+      ]
+    },
+    {
+      "tag": "ece_semester_7_complete_subjects",
+      "patterns": [
+        "What are all the subjects in ECE 7th semester?",
+        "Complete subject list for ECE 4th year 1st sem",
+        "ECE final year sem 7 advanced computing tracks"
+      ],
+      "responses": [
+        "ECE Semester VII deep dives into extreme industrial VLSI and global network systems:\n- Theory: 1. VLSI Design, 2. Data Communication and Computer Networks, 3. Professional Elective-II (Embedded Systems / IoT blocks), 4. Professional Elective-III, 5. Open Elective-II.\n- Practicals: VLSI Design Lab, Electronic Design and Automation (EDA) Lab, Industry Project Seminar Presentation Node.",
+        "ECE Semester VII targets systemic industrial design tracks and micro-networks:\n- Theory: 1. VLSI Design, 2. Data Communication and Computer Networks, 3. Mobile Cellular Communications.\n- Professional Elective-II (Choose One): Internet of Things (IoT), Advanced Digital Signal Processing, FPGA Design Layouts.\n- Professional Elective-III (Choose One): Coding Theory and Cryptography, Satellite Communication, Machine Learning Baselines.\n- Open Elective-II (Choose One): Entrepreneurship Development, Optimization Techniques.\n- Practicals: 4. VLSI Design Lab, 5. Electronic Design Automation (EDA) Lab, 6. Industrial Project Seminar Node."
+      ]
+    },
+    {
+      "tag": "ece_semester_8_complete_subjects",
+      "patterns": [
+        "What are all the subjects in ECE 8th semester?",
+        "Complete subject list for ECE 4th year 2nd sem",
+        "ECE final semester capstone project electives matrix"
+      ],
+      "responses": [
+        "ECE Semester VIII focuses on advanced radar metrics, cellular topologies, and major project launch:\n- Theory: 1. Mobile Cellular Communications, 2. Professional Elective-IV (Radar / Satellite Systems), 3. Open Elective-III.\n- Practicals: Technical Seminar presentation node, Comprehensive Viva-Voce, and Full Capstone Main Project Phase-II Execution.",
+        "ECE Semester VIII focuses purely on enterprise scaling electives and major execution:\n- Professional Elective-IV (Choose One): Neural Networks, Global Navigation Satellite Systems (GNSS), Radar Systems.\n- Professional Elective-V (Choose One): Real-Time Operating Systems (RTOS), Software Defined Radio, Low Power VLSI.\n- Open Elective-III (Choose One): Disaster Management, Block Chain Technologies.\n- Practicals: 1. Technical Seminar, 2. Comprehensive Viva-Voce Evaluation, 3. Main Project Work (Phase-II Continuous Execution Module)."
+      ]
+    },
+    {
+      "tag": "ece_department_hod",
+      "patterns": [
+        "Who is the HOD of ECE in MVSR?",
+        "Tell me about Mr Nuli Namassivaya",
+        "Who is the current Electronics and Communication branch Head?",
+        "ECE HOD contact details and email id"
+      ],
+      "responses": [
+        "Mr. Nuli Namassivaya is the Associate Professor and Head of the Department of Electronics and Communication Engineering (ECE) at MVSR Engineering College. For official academic or departmental inquiries, you can reach him via email at hod_ece@mvsrec.edu.in."
+      ]
+    },
+    {
+      "tag": "ece_hod_education_experience",
+      "patterns": [
+        "What are the qualifications of ECE HOD?",
+        "How much experience does Mr Nuli Namassivaya have?",
+        "Where did MVSR ECE HOD complete his graduation?"
+      ],
+      "responses": [
+        "Mr. Nuli Namassivaya has over three decades (30+ years) of deep academic and industry experience across Electronics, Electrical, Communication, and Computer Engineering. He earned his B.E. from Gulbarga University (1989), a PG Diploma in Computer Science (1990), and an M.Tech in Automation and Control Systems from JNTU Hyderabad (1994) as a University Topper."
+      ]
+    },
+    {
+      "tag": "ece_hod_research_awards",
+      "patterns": [
+        "What are the research interests of ECE HOD?",
+        "Tell me about Mr Nuli Namassivaya's patents and awards",
+        "GNSS and Satellite Navigation expertise in MVSR"
+      ],
+      "responses": [
+        "His core research interests include GNSS (Global Navigation Satellite Systems), Automation & Control Systems, and IoT. He has published 53 research papers, won six Best Paper Awards, and holds a patent on 'Performance and Cost Global Satellite Navigation Systems' (published Jan 2023). His notable honors include the Best Indian Golden Personalities Award (2025) and an Honorary Doctorate for exceptional research and teaching contributions."
+      ]
+    },
+    {
+      "tag": "ece_hod_leadership_activities",
+      "patterns": [
+        "What professional bodies is ECE HOD associated with?",
+        "Workshops and student fests organized by ECE HOD"
+      ],
+      "responses": [
+        "Mr. Namassivaya has organized numerous national workshops, short-term courses, and student tech festivals at MVSR since joining in 1995. He has held active leadership roles in premium professional bodies including IETE, CSI, ISTE, ISOI, IE(I), and the Broadcast Engineering Society (BES)."
+      ]
+    },
+    {
+      "tag": "ece_faculty_senior_professors",
+      "patterns": [
+        "Who are the senior professors or associate professors in MVSR ECE?",
+        "List of senior teaching staff in ECE department",
+        "Tell me about Dr Usha Kamale or Dr Nookala Srinivasa Rao"
+      ],
+      "responses": [
+        "The senior academic leadership panel of the ECE Department consists of highly experienced professors:\n1. Er. Nuli Namassivaya (Associate Professor & HOD - 37 years exp)\n2. Dr. Usha Kamale (Professor - 26 years exp)\n3. Dr. Nookala Srinivasa Rao (Professor - 28 years exp)\n4. Dr. Srikurmam V. R. Manimala (Associate Professor - 28 years exp)\n5. Dr. Tatikonda Kavitha (Associate Professor - 30 years exp)\n6. Dr. S. Swapna Rani (Associate Professor - 15 years exp)\n7. Dr. Sharath Kumar D R V A (Associate Professor - 24 years exp)."
+      ]
+    },
+    {
+      "tag": "ece_faculty_phd_count",
+      "patterns": [
+        "How many PhD holders are teaching in MVSR ECE?",
+        "List of doctorates in ECE branch",
+        "ECE department faculty qualifications"
+      ],
+      "responses": [
+        "The ECE department maintains high academic standards with 9 core Doctorate (Ph.D.) faculty members, including Er. Nuli Namassivaya (HOD, pursuing Ph.D.), Dr. Usha Kamale, Dr. Srikurmam V. R. Manimala, Dr. Tatikonda Kavitha, Dr. S. Swapna Rani, Dr. Sharath Kumar, Dr. Eranki V. Nagalakshmi, Dr. K.V.B.L. Deepthi, Dr. Ashok Kumar K, and Dr. Nookala Srinivasa Rao. Almost all other Assistant Professors are actively pursuing their Ph.D."
+      ]
+    },
+    {
+      "tag": "ece_faculty_assistant_professors",
+      "patterns": [
+        "Who are the Assistant Professors in ECE department?",
+        "List the teaching staff of ECE branch in MVSR",
+        "ECE assistant professors list"
+      ],
+      "responses": [
+        "The ECE department features a vast team of competent Assistant Professors: Mr. Devalraju VSR Sesidhar, Dr. Eranki V Nagalakshmi, Mr. Gugulothu Sravan Kumar, Mr. Komaraneni Narasimha Rao, Mrs. Nathala Kavitha, Mr. Dakey Sudhir, Mrs. Boddu Bhavani, Mr. Veluguri Suresh Kumar, Mr. M Sarat Chandra, Dr. K V B L Deepthi, Mr. S Sreehari, Mr. Gajula Mahendar, Mrs. Mallela Deepthi, Mr. Gaddam Vishnu Kanth (M.E. program), Mr. Chigullapalli Laxmana Sai, Mrs. Velpuri Vijayalakshmi, Mr. Sreepada Ravi Kumar, Mrs. Kavya Kavali, Mr. Kalvala Srikanth, Mrs. K. Aruna, Dr. Ashok Kumar K, and Mr. K. Shravan Kumar."
+      ]
+    },
+    {
+      "tag": "ece_technical_support_staff",
+      "patterns": [
+        "Who is the technical or lab support staff in ECE?",
+        "List of lab assistants in ECE department MVSR",
+        "Who manages the hardware labs in ECE?"
+      ],
+      "responses": [
+        "The advanced ECE hardware laboratories are managed by an experienced technical crew:\n- Lab Assistants: Mr. R. Kumaraiah (M.Tech, 23 years exp), Mr. J. Anantha Krishna (B.Tech, 32 years total exp).\n- Tech-II Specialists: Mrs. A. Gouri Devi, Mr. G. Reddiyya (25 years exp), Mrs. D. Bhavani (22 years exp).\n- Tech-III / Lab Techs: Mr. K. Sridhar Raju (26 years exp), Mrs. G. Madhavi, and Mr. Boyini Uday Bhanu (Electrical support)."
+      ]
+    },
+    {
+      "tag": "ece_faculty_experience_highlights",
+      "patterns": [
+        "Who is the most experienced faculty in MVSR ECE?",
+        "Tell me about industry experience in ECE department",
+        "Experienced teachers in ECE branch"
+      ],
+      "responses": [
+        "The department boasts immense experience: Er. Nuli Namassivaya (HOD) leads with 37 years of total experience. Following him, Mr. J. Anantha Krishna (Tech Staff) has 32 years, Dr. Tatikonda Kavitha has 30 years, Mr. Komaraneni Narasimha Rao and Mr. Kalvala Srikanth have 29 years, and Dr. Nookala Srinivasa Rao has 28 years of core engineering experience."
+      ]
+    },
+    {
+      "tag": "ece_semester_1_complete_subjects",
+      "patterns": [
+        "Give me the full list of subjects for ECE 1st semester",
+        "What are all the subjects in ECE Sem 1?",
+        "MVSREC ECE 1st sem engineering complete course list"
+      ],
+      "responses": [
+        "ECE Semester I consists of basic sciences and foundational engineering papers:\n- Theory: 1. Engineering Mathematics-I, 2. Engineering Physics, 3. Basic Electrical Engineering.\n- Labs / Practicals: 4. Engineering Physics Lab, 5. Basic Electrical Engineering Lab, 6. Engineering Graphics & Design."
+      ]
+    },
+    {
+      "tag": "ece_semester_2_complete_subjects",
+      "patterns": [
+        "Give me the full list of subjects for ECE 2nd semester",
+        "What are all the subjects in ECE Sem 2?",
+        "MVSREC ECE 1st year 2nd sem curriculum map"
+      ],
+      "responses": [
+        "ECE Semester II expands the engineering foundation with core programming and sciences:\n- Theory: 1. Engineering Mathematics-II, 2. Engineering Chemistry, 3. Programming for Problem Solving (C Language), 4. English.\n- Labs / Practicals: 5. Engineering Chemistry Lab, 6. Programming for Problem Solving Lab, 7. English Language and Communication Skills Lab, 8. Engineering Workshop."
+      ]
+    },
+    {
+      "tag": "eee_department_history_milestones",
+      "patterns": [
+        "When was EEE department established in MVSR?",
+        "Tell me the history of Electrical and Electronics engineering in MVSR",
+        "When did the first batch of EEE graduate from MVSREC?"
+      ],
+      "responses": [
+        "The Department of Electrical and Electronics Engineering (EEE) at MVSR Engineering College was established in 1997. Training bright engineering minds for over two decades, the department proudly saw its first graduating batch step out in the year 2001."
+      ]
+    },
+    {
+      "tag": "eee_accreditation_labs",
+      "patterns": [
+        "Is MVSR EEE accredited by NBA?",
+        "What is the status of NBA accreditation for EEE branch?",
+        "How many labs are there in Electrical department?"
+      ],
+      "responses": [
+        "The B.E. (EEE) Undergraduate program at MVSR Engineering College is provisionally accredited by the National Board of Accreditation (NBA) for a period of three years, effective from June 15, 2022. The department boasts 10 well-equipped, state-of-the-art laboratories that bridge university academic standards with current industry technical needs."
+      ]
+    },
+    {
+      "tag": "eee_vision_mission",
+      "patterns": [
+        "What is the vision and mission of EEE department?",
+        "What are the core mission statements of MVSR EEE?"
+      ],
+      "responses": [
+        "Vision: To impart knowledge and prepare the students to become committed professionals with human values.\nMission Activities: 1. Provide a sound foundation in power systems, drives, electronics, and allied engineering areas. 2. Create a supportive environment to make learning joyful and stimulating. 3. Encourage innovation and entrepreneurship in designing electrical systems. 4. Inculcate communication skills, lifelong learning, and professional ethics."
+      ]
+    },
+    {
+      "tag": "eee_professional_societies_placements",
+      "patterns": [
+        "What student chapters or professional bodies are in EEE?",
+        "Does EEE have IEEE-PES chapter?",
+        "How are the placements in EEE department?"
+      ],
+      "responses": [
+        "To keep students on par with global developments, the department runs active professional student chapters including IE (Institution of Engineers), ISTE, and the prestigious IEEE-PES (Power & Energy Society). Backed by this technical exposure, the EEE department has always maintained an impressive campus placement record."
+      ]
+    },
+    {
+      "tag": "eee_peo_pso_objectives",
+      "patterns": [
+        "What are the PSOs of EEE branch?",
+        "Program Educational Objectives of MVSR EEE",
+        "What will an EEE student achieve after graduation?"
+      ],
+      "responses": [
+        "Program Specific Outcomes (PSOs):\n- PSO 1: Ability to analyze, design, and provide engineering solutions in areas related to EEE.\n- PSO 2: Ability to design, simulate, and develop electrical and electronic products using Electronic Design Automation (EDA) tools.\nProgram Educational Objectives (PEOs) focus on producing technically competent professionals who excel in the electrical industry, research, academia, and consulting firms while serving society responsibly."
+      ]
+    },
+    {
+      "tag": "eee_department_portal_links",
+      "patterns": [
+        "Where can I find EEE study material or time tables?",
+        "List portal resources for EEE department",
+        "EEE faculty publications and research links"
+      ],
+      "responses": [
+        "The EEE department portal provides direct navigation access nodes for: Class Time Tables, Online Classwork, Study Material, University Ranks & Results, Course Outcomes (CO-PO Attainments), Faculty Honors, Research Publications, R&D Consultancy trackers, and Department Newsletters/Blogs."
+      ]
+    },
+    {
+      "tag": "eee_department_hod",
+      "patterns": [
+        "Who is the HOD of EEE in MVSR?",
+        "Tell me about Dr Pokanati V V Rama Rao",
+        "Who is the current Electrical engineering branch Head?",
+        "EEE HOD email id and contact information"
+      ],
+      "responses": [
+        "Dr. Pokanati V. V. Rama Rao is a Professor & the Head of the Department of Electrical and Electronics Engineering (EEE) at MVSR Engineering College. He also serves as the Chairman of the Board of Studies (BOS) and an Academic Council Member. You can contact him via email at hod_eee@mvsrec.edu.in."
+      ]
+    },
+    {
+      "tag": "eee_hod_education_experience",
+      "patterns": [
+        "What are the qualifications of EEE HOD Dr Rama Rao?",
+        "How many years of experience does MVSR EEE HOD have?",
+        "Academic background of Electrical department head"
+      ],
+      "responses": [
+        "Dr. Rama Rao has over 26 years of professional experience, including more than 25 years in teaching and 1 year in industry. He has served in elite roles like Project Coordinator, Head of Department, Dean, and Principal. He holds a B.Tech in EEE, an M.Tech in Electrical Power Engineering, and a Ph.D. in Electrical Power Systems from JNTU Hyderabad."
+      ]
+    },
+    {
+      "tag": "eee_hod_research_funding_patents",
+      "patterns": [
+        "How much research funding did EEE HOD secure?",
+        "Tell me about Dr Pokanati Rama Rao's patents and books",
+        "How many research papers has EEE HOD published?"
+      ],
+      "responses": [
+        "Dr. Rama Rao has published 48 papers in international journals, presented 69 papers at conferences, and authored two books. He has guided multiple Ph.D. scholars, holds 4 published patents, and has successfully secured external funding exceeding Rs. 3 Crores for various government-sponsored projects."
+      ]
+    },
+    {
+      "tag": "eee_hod_specialization_certifications",
+      "patterns": [
+        "What subjects does EEE HOD teach?",
+        "What are the MATLAB and NPTEL certifications of EEE HOD?",
+        "AI and Machine Learning expertise in MVSR EEE"
+      ],
+      "responses": [
+        "His core teaching includes Power Systems, Control Systems, HVDC/FACTS, Electric Vehicles, and AI/Optimization techniques. He is highly certified across advanced tools, holding NPTEL tags in Python, Machine Learning, Deep Learning, and multiple MATLAB/Simulink Onramp certifications (Control Design, Reinforcement Learning)."
+      ]
+    },
+    {
+      "tag": "eee_hod_awards_affiliations",
+      "patterns": [
+        "What awards did EEE HOD win?",
+        "Is ECE or EEE HOD an IEEE senior member?",
+        "Professional body memberships of Dr P V V Rama Rao"
+      ],
+      "responses": [
+        "Dr. Rama Rao is a Senior Member of IEEE, Fellow of IEI & IETE, and Life Member of ISTE. He serves as the Editor-in-Chief of i-manager’s Journal on Circuits and Systems. His premium accolades include the Emerging Leader Award (Venus International Foundation) and the Best Academician Award (Hyderabad)."
+      ]
+    },
+    {
+      "tag": "eee_hod_scholar_profiles",
+      "patterns": [
+        "Google Scholar link or Vidwan ID of EEE HOD",
+        "Scopus Author ID and Orcid profile of Dr Pokanati Rama Rao",
+        "Find MVSR EEE HOD on LinkedIn"
+      ],
+      "responses": [
+        "You can track Dr. Rama Rao's research footprints online: Vidwan ID is 326298, Scopus Author ID is 55060290900, and his ORCiD is 0000-0001-9243-0320. His verified details are accessible on Google Scholar and LinkedIn portals."
+      ]
+    },
+    {
+      "tag": "eee_faculty_senior_professors",
+      "patterns": [
+        "Who are the senior professors or associate professors in MVSR EEE?",
+        "List of senior teaching staff in Electrical department",
+        "Tell me about Dr D Hari Krishna or Dr T Chandra Shekar"
+      ],
+      "responses": [
+        "The senior academic leadership panel of the EEE Department includes highly distinguished professors:\n1. Dr. P. V. V. Rama Rao (Professor & HoD - PhD, 29 years total exp)\n2. Dr. D. Hari Krishna (Associate Professor - PhD, 22 years total exp)\n3. Dr. T. Chandra Shekar (Associate Professor - PhD from IIT Delhi, 21 years total exp)."
+      ]
+    },
+    {
+      "tag": "eee_faculty_doctorates",
+      "patterns": [
+        "How many PhD holders are there in MVSR EEE department?",
+        "List of doctorates or IIT graduates in Electrical branch",
+        "EEE faculty with PhD qualification"
+      ],
+      "responses": [
+        "The EEE department hosts highly qualified experts, including 4 core Doctorate (Ph.D.) holders: Dr. P. V. V. Rama Rao (HoD), Dr. D. Hari Krishna, Dr. T. Chandra Shekar (an alumnus of IIT Delhi), and Dr. Y. Laxmi Narasimha Rao (Assistant Professor). Other senior assistant professors are actively pursuing their research work."
+      ]
+    },
+    {
+      "tag": "eee_faculty_assistant_professors",
+      "patterns": [
+        "Who are the Assistant Professors in EEE department?",
+        "List the teaching staff of EEE branch in MVSR",
+        "Electrical engineering assistant professors list"
+      ],
+      "responses": [
+        "The EEE Assistant Professors team includes experienced academicians: Mr. P. V. V. Raghava Sharma, Mr. S. Shyam Mohan, Dr. Y. Laxmi Narasimha Rao, Mr. Gurram Satyanarayana, Mr. N. Ravi, Mr. Palaparthy Babu Guru Prasanna, Mr. I. Narasimha Swamy (pursuing Ph.D.), Mr. V. Raghu Krishna, Mr. N. Bharat Mohan (pursuing Ph.D.), and Mr. B. Ramakrishna."
+      ]
+    },
+    {
+      "tag": "eee_technical_support_staff",
+      "patterns": [
+        "Who is the technical or lab support staff in EEE?",
+        "List of lab assistants in EEE department MVSR",
+        "Who handles electrical machines and power systems labs?"
+      ],
+      "responses": [
+        "The core EEE machinery and power labs are supported by an experienced technical team:\n- Lab Assistants: Mr. Soma Srinivas (DEEE, 29 years exp), Mr. M. Ramesh Kumar (DEEE, 30 years total exp).\n- Lab Technicians (Tech-III / II): Mr. Palla Manohar Reddy (25 years exp), Mr. S. Natarajan (M.Tech, 28 years exp), Mr. P. V. S. V. Subrahmanyam (ITI, 28 years exp), and Mr. Undrathi Ravindar (M.Tech, 14 years exp)."
+      ]
+    },
+    {
+      "tag": "eee_faculty_experience_highlights",
+      "patterns": [
+        "Who is the most experienced faculty in MVSR EEE?",
+        "Who has highest teaching experience in Electrical branch?",
+        "List of longest serving EEE faculty in MVSR"
+      ],
+      "responses": [
+        "In the EEE department, high-level expertise is led by: 1. Mr. M. Ramesh Kumar (Technical Staff) with 30 years of total experience. 2. Dr. P. V. V. Rama Rao (HoD) with 29 years. 3. Mr. Soma Srinivas (Technical Staff) with 29 years. 4. Mr. S. Natarajan and Mr. P. V. S. V. Subrahmanyam with 28 years of core technical engineering experience."
+      ]
+    },
+    {
+      "tag": "eee_semester_1_complete_subjects",
+      "patterns": [
+        "Give me the full list of subjects for EEE 1st semester",
+        "What are all the subjects in EEE Sem 1?",
+        "MVSREC EEE 1st sem engineering complete course list"
+      ],
+      "responses": [
+        "EEE Semester I covers standard basic science and fundamental tracks:\n- Theory: 1. Engineering Mathematics-I, 2. Engineering Physics, 3. Basic Electrical Engineering.\n- Labs / Practicals: 4. Engineering Physics Lab, 5. Basic Electrical Engineering Lab, 6. Engineering Graphics & Design."
+      ]
+    },
+    {
+      "tag": "eee_semester_2_complete_subjects",
+      "patterns": [
+        "Give me the full list of subjects for EEE 2nd semester",
+        "What are all the subjects in EEE Sem 2?",
+        "MVSREC EEE 1st year 2nd sem curriculum map"
+      ],
+      "responses": [
+        "EEE Semester II expands technical foundations and computational frameworks:\n- Theory: 1. Engineering Mathematics-II, 2. Engineering Chemistry, 3. Programming for Problem Solving (C Language), 4. English.\n- Labs / Practicals: 5. Engineering Chemistry Lab, 6. Programming for Problem Solving Lab, 7. English Language and Communication Skills Lab, 8. Engineering Workshop."
+      ]
+    },
+    {
+      "tag": "eee_semester_3_complete_subjects",
+      "patterns": [
+        "What are all the subjects in EEE 3rd semester?",
+        "Complete subject list for EEE 2nd year 1st sem",
+        "EEE sem 3 theory and labs structural dataset"
+      ],
+      "responses": [
+        "EEE Semester III introduces core hardware electronic networks and magnetic tracking:\n- Theory: 1. Mathematics-III (Probability & Statistics), 2. Analog Electronics, 3. Electrical Circuit Analysis, 4. Electrical Machines-I, 5. Electromagnetic Fields, 6. Indian Constitution.\n- Labs / Practicals: 7. Analog Electronics Lab, 8. Electrical Circuits Lab, 9. Basic Electrical Engineering Laboratory."
+      ]
+    },
+    {
+      "tag": "eee_semester_4_complete_subjects",
+      "patterns": [
+        "What are all the subjects in EEE 4th semester?",
+        "Complete subject list for EEE 2nd year 2nd sem",
+        "EEE sem 4 processing and logic curriculum systems"
+      ],
+      "responses": [
+        "EEE Semester IV builds advanced digital processing and AC machinery elements:\n- Theory: 1. Digital Electronics & Logic Design, 2. Electrical Machines-II, 3. Power Systems-I, 4. Electrical Measurements & Instrumentation, 5. Signals and Systems, 6. Environmental Science.\n- Labs / Practicals: 7. Electrical Machines-I Lab, 8. Digital Electronics Lab, 9. Electrical Measurements Lab."
+      ]
+    },
+    {
+      "tag": "eee_semester_5_complete_subjects",
+      "patterns": [
+        "What are all the subjects in EEE 5th semester?",
+        "Complete subject list for EEE 3rd year 1st sem",
+        "EEE sem 5 grid architectures and processors list"
+      ],
+      "responses": [
+        "EEE Semester V transitions heavily into grid automation and control nodes:\n- Theory: 1. Control Systems, 2. Power Electronics, 3. Power Systems-II, 4. Microprocessors & Microcontrollers, 5. Managerial Economics & Accountancy.\n- Professional Elective-I (Choose One): Renewable Energy Sources, Special Electrical Machines.\n- Labs / Practicals: 6. Electrical Machines-II Lab, 7. Control Systems Lab, 8. Microprocessors Lab."
+      ]
+    },
+    {
+      "tag": "eee_semester_6_complete_subjects",
+      "patterns": [
+        "What are all the subjects in EEE 6th semester?",
+        "Complete subject list for EEE 3rd year 2nd sem",
+        "EEE sem 6 semiconductor drives and electives track"
+      ],
+      "responses": [
+        "EEE Semester VI features structural high-efficiency protection schemas and digital signal tools:\n- Theory: 1. Power Semiconductor Drives, 2. Power System Protection & Switchgear, 3. Digital Signal Processing.\n- Professional Elective-II (Choose One): High Voltage Engineering, Electric Vehicle Technologies, Artificial Intelligence Applications in EEE.\n- Open Elective-I (Choose One): Cyber Security, Intellectual Property Rights, Non-Conventional Energy Engines.\n- Labs / Practicals: 4. Power Electronics & Drives Lab, 5. Power Systems Lab, 6. Mini Project Node."
+      ]
+    },
+    {
+      "tag": "eee_semester_7_complete_subjects",
+      "patterns": [
+        "What are all the subjects in EEE 7th semester?",
+        "Complete subject list for EEE 4th year 1st sem",
+        "EEE final year sem 7 advanced computing tracks"
+      ],
+      "responses": [
+        "EEE Semester VII hits micro-networks automation and specialized grid optimization systems:\n- Theory: 1. Power System Operation & Control, 2. Utilization of Electrical Energy, 3. Industrial Automation & PLC Systems.\n- Professional Elective-III (Choose One): Advanced Control Systems, Flexible AC Transmission Systems (FACTS), Smart Grid Infrastructures.\n- Professional Elective-IV (Choose One): Data Structures and Algorithms, Digital Control Systems.\n- Open Elective-II (Choose One): Entrepreneurship Development, Operations Research.\n- Labs / Practicals: 4. Industrial Automation & PLC Lab, 5. Computer Applications in Power Systems Lab, 6. Project Seminar Node."
+      ]
+    },
+    {
+      "tag": "eee_semester_8_complete_subjects",
+      "patterns": [
+        "What are all the subjects in EEE 8th semester?",
+        "Complete subject list for EEE 4th year 2nd sem",
+        "EEE final semester capstone project electives matrix"
+      ],
+      "responses": [
+        "EEE Semester VIII concentrates purely on distribution stability and terminal evaluations:\n- Theory: 1. Power Quality & FACTS, 2. Electrical Estimation and Costing.\n- Professional Elective-V (Choose One): Distributed Generation, Energy Storage Systems, Power System Reliability.\n- Open Elective-III (Choose One): Disaster Management, Blockchain Technologies.\n- Labs / Practicals: 3. Technical Seminar Presentation, 4. Comprehensive Viva-Voce Evaluation, 5. Main Project Work (Phase-II Continuous Execution Module)."
+      ]
+    },
+    {
+      "tag": "mechanical_department_overview",
+      "patterns": [
+        "Tell me about Mechanical Engineering department in MVSR",
+        "When was Mechanical branch established?",
+        "Mechanical engineering milestones and rankings"
+      ],
+      "responses": [
+        "The Department of Mechanical Engineering at MVSR Engineering College was established in 1981. It offers a B.E. program in Mechanical Engineering and an M.E. program in CAD/CAM. The department has consistently earned NBA accreditation (2002, 2007, 2013, 2018) and achieved an All India 10th Rank in SAE BAJA-2019."
+      ]
+    },
+    {
+      "tag": "mechanical_vision_mission",
+      "patterns": [
+        "What is the vision and mission of Mechanical department?",
+        "Mechanical engineering department mission statements"
+      ],
+      "responses": [
+        "Vision: To impart education of highest standards that will prepare students for productive careers as competent professionals in Mechanical Engineering, and for higher studies and research. Mission: Focuses on laying a sound foundation in mechanical areas, creating a stimulating learning ambiance, designing systems to meet specific needs, and fostering entrepreneurial skills while addressing societal and industrial contemporary problems."
+      ]
+    },
+    {
+      "tag": "mechanical_peo_pso",
+      "patterns": [
+        "What are PEOs of BE Mechanical?",
+        "What are the PSOs for Mechanical engineering?",
+        "What does ME CAD/CAM program offer?"
+      ],
+      "responses": [
+        "For BE Mechanical: PEOs focus on technical innovation, professional success in multidisciplinary teams, and career advancement. PSOs include 'Research Potential' (usage of advanced tools for modeling & multiphysics analysis) and 'Competent Areas' (designing and building components using fabrication techniques). The PG program in M.E. (CAD/CAM) focuses on high-level technical competency in design and manufacturing for research & leadership roles."
+      ]
+    },
+    {
+      "tag": "mechanical_portal_resources",
+      "patterns": [
+        "Where can I find Mechanical syllabus and time tables?",
+        "How to access MESA newsletter or previous papers?",
+        "List portal resources for Mechanical branch"
+      ],
+      "responses": [
+        "The Mechanical Engineering department portal provides access to essential resources: Class Time Tables, Online Classwork, Study Material, University Ranks/Results, MESA Newsletter, Industry Consultancy trackers, and Previous Question Papers."
+      ]
+    },
+    {
+      "tag": "mech_department_hod",
+      "patterns": [
+        "Who is the HOD of Mechanical engineering in MVSR?",
+        "Tell me about Dr Gujjala Venkata Subbaiah",
+        "Who is the current Mechanical branch Head?",
+        "Mechanical HOD contact details and email"
+      ],
+      "responses": [
+        "Dr. Gujjala Venkata Subbaiah is the Professor and Head of the Department of Mechanical Engineering at MVSR Engineering College. For departmental or academic inquiries, you can reach him at hod_mech@mvsrec.edu.in."
+      ]
+    },
+    {
+      "tag": "mech_hod_education_experience",
+      "patterns": [
+        "What are the qualifications of Mechanical HOD?",
+        "How much experience does Dr G Venkata Subbaiah have?",
+        "Where did MVSR Mechanical HOD work previously?"
+      ],
+      "responses": [
+        "Dr. Subbaiah brings over 28 years of extensive teaching, research, and administrative experience. He earned his M.Tech and Ph.D. from JNTU Ananthapuram. Before joining MVSR in 2013, he served at prestigious institutions including Vasavi College of Engineering, KITS Warangal, and SASTRA Deemed University."
+      ]
+    },
+    {
+      "tag": "mech_hod_research_expertise",
+      "patterns": [
+        "What are the research interests of Mechanical HOD?",
+        "Tell me about Dr G Venkata Subbaiah's expertise",
+        "IC engines and Heat transfer research MVSR"
+      ],
+      "responses": [
+        "His core expertise spans computational and experimental studies in IC Engines, Heat Transfer, Refrigeration, Air Conditioning, and Energy Systems. He has published over 30 research papers in reputed national and international journals."
+      ]
+    },
+    {
+      "tag": "mech_hod_leadership_affiliations",
+      "patterns": [
+        "What professional bodies is Mechanical HOD associated with?",
+        "Is Mechanical HOD a member of ISTE or IEI?",
+        "Leadership roles held by Dr G Venkata Subbaiah"
+      ],
+      "responses": [
+        "Dr. Subbaiah is a Fellow of ISTE and serves as a Council Member of the Institution of Engineers (India) for the 2025-29 term. He is also a Senior Life Member and Vice President of ISTE, contributing significantly to professional bodies at both state and national levels."
+      ]
+    },
+    {
+      "tag": "mech_faculty_professors",
+      "patterns": [
+        "Who are the professors in Mechanical engineering department?",
+        "List senior professors in MVSR Mech",
+        "Tell me about Dr Saparey Gajanana or Dr Jaya Kanda Samy"
+      ],
+      "responses": [
+        "The senior academic leadership of the Mechanical Engineering Department includes:\n1. Dr. Gujjala Venkata Subbaiah (Professor & HOD - 28 years exp)\n2. Dr. Saparey Gajanana (Professor - 27 years exp)\n3. Dr. Jaya Kanda Samy (Professor - 24 years exp)\n4. Dr. B. Ravi Kumar (Associate Professor - 31 years exp)\n5. Dr. Suri Srinivas (Associate Professor - 27 years exp)."
+      ]
+    },
+    {
+      "tag": "mech_faculty_phd_count",
+      "patterns": [
+        "How many PhD holders are teaching in Mechanical branch?",
+        "List of doctorates in Mechanical department",
+        "Mechanical engineering faculty qualifications"
+      ],
+      "responses": [
+        "Mechanical department emphasizes high-level research, with a vast number of PhD holders including: Dr. G. Venkata Subbaiah, Dr. Saparey Gajanana, Dr. Jaya Kanda Samy, Dr. B. Ravi Kumar, Dr. Suri Srinivas, Dr. Bonthala Suresh Kumar Reddy, Dr. Veerabathini Suman Raju, Dr. Rachamala Ravi Kumar, Dr. Gadidesh Prakasham, Dr. C. Sumalatha, and Dr. M. Kameswara Reddy."
+      ]
+    },
+    {
+      "tag": "mech_technical_staff",
+      "patterns": [
+        "Who is the technical support staff in Mech?",
+        "List of lab assistants in Mechanical department",
+        "Who manages labs in MVSR Mechanical branch?"
+      ],
+      "responses": [
+        "The labs are expertly managed by a veteran technical team:\n- Lab Assistants: Mr. M. Venkata Ramana and Mr. M. Vasavi Krishna.\n- Tech-II/III Specialists: Mr. K.S. Hema Kumar (29 yrs), Mr. K. Jayapal Reddy (29 yrs), Mr. P. Venkateswar Reddy (28 yrs), Mr. R. Madhusudan (25 yrs), and Mr. J. Govardhan (41 years of legacy expertise)."
+      ]
+    },
+    {
+      "tag": "mech_faculty_experience_highlights",
+      "patterns": [
+        "Who is the most experienced person in Mechanical department?",
+        "Who has the highest service in MVSR Mechanical branch?",
+        "List of senior-most staff in Mech department"
+      ],
+      "responses": [
+        "The department holds immense experience: Mr. J. Govardhan (Technical Support) leads with 41 years of service. Following him, Dr. B. Ravi Kumar has 31 years, while Mr. K.S. Hema Kumar, Mr. K. Jayapal Reddy, and Mr. M. Ramesh all possess 29 years of institutional engineering experience."
+      ]
+    },
+    {
+      "tag": "mech_semester_1_complete_subjects",
+      "patterns": [
+        "List subjects for Mech 1st sem",
+        "What are Mech 1st year 1st sem subjects?"
+      ],
+      "responses": [
+        "Mechanical Semester I: 1. Mathematics-I, 2. Engineering Physics, 3. Basic Electrical Engineering, 4. Engineering Graphics & Design (Lab), 5. Engineering Physics Lab."
+      ]
+    },
+    {
+      "tag": "mech_semester_2_complete_subjects",
+      "patterns": [
+        "List subjects for Mech 2nd sem",
+        "What are Mech 1st year 2nd sem subjects?"
+      ],
+      "responses": [
+        "Mechanical Semester II: 1. Mathematics-II, 2. Engineering Chemistry, 3. Programming for Problem Solving, 4. English, 5. Engineering Chemistry Lab, 6. Programming Lab, 7. English Lab, 8. Engineering Workshop."
+      ]
+    },
+    {
+      "tag": "mech_semester_3_complete_subjects",
+      "patterns": [
+        "List subjects for Mech 3rd sem",
+        "What are Mech 2nd year 1st sem subjects?"
+      ],
+      "responses": [
+        "Mechanical Semester III: 1. Mathematics-III, 2. Mechanics of Solids, 3. Thermodynamics, 4. Metallurgy & Material Science, 5. Manufacturing Processes, 6. Mechanical Engineering Lab-I."
+      ]
+    },
+    {
+      "tag": "mech_semester_4_complete_subjects",
+      "patterns": [
+        "List subjects for Mech 4th sem",
+        "What are Mech 2nd year 2nd sem subjects?"
+      ],
+      "responses": [
+        "Mechanical Semester IV: 1. Kinematics of Machinery, 2. Thermal Engineering-I, 3. Fluid Mechanics & Hydraulic Machinery, 4. Manufacturing Technology, 5. Environmental Science, 6. Mechanical Engineering Lab-II."
+      ]
+    },
+    {
+      "tag": "mech_semester_5_complete_subjects",
+      "patterns": [
+        "List subjects for Mech 5th sem",
+        "What are Mech 3rd year 1st sem subjects?"
+      ],
+      "responses": [
+        "Mechanical Semester V: 1. Dynamics of Machinery, 2. Thermal Engineering-II, 3. Machine Design-I, 4. Metrology & Machine Tools, 5. Managerial Economics & Accountancy, 6. Machine Tools Lab."
+      ]
+    },
+    {
+      "tag": "mech_semester_6_complete_subjects",
+      "patterns": [
+        "List subjects for Mech 6th sem",
+        "What are Mech 3rd year 2nd sem subjects?"
+      ],
+      "responses": [
+        "Mechanical Semester VI: 1. Machine Design-II, 2. Finite Element Analysis (FEA), 3. Heat Transfer, 4. Professional Elective-I (e.g., Robotics/Automotive), 5. Open Elective-I, 6. Thermal Engineering Lab."
+      ]
+    },
+    {
+      "tag": "mech_semester_7_complete_subjects",
+      "patterns": [
+        "List subjects for Mech 7th sem",
+        "What are Mech 4th year 1st sem subjects?"
+      ],
+      "responses": [
+        "Mechanical Semester VII: 1. CAD/CAM, 2. Production Planning & Control, 3. Professional Elective-II (e.g., Refrigeration/Power Plant), 4. Professional Elective-III, 5. Open Elective-II, 6. CAD/CAM Lab."
+      ]
+    },
+    {
+      "tag": "mech_semester_8_complete_subjects",
+      "patterns": [
+        "List subjects for Mech 8th sem",
+        "What are Mech 4th year 2nd sem subjects?"
+      ],
+      "responses": [
+        "Mechanical Semester VIII: 1. Professional Elective-IV, 2. Professional Elective-V, 3. Open Elective-III, 4. Technical Seminar, 5. Main Project Phase-II."
+      ]
+    },
+    {
+      "tag": "it_department_overview",
+      "patterns": [
+        "Tell me about IT department in MVSR",
+        "When was Information Technology branch started in MVSREC?",
+        "IT department milestones and highlights"
+      ],
+      "responses": [
+        "The Department of Information Technology (IT) at MVSR Engineering College was established in the year 2000. It offers a B.E. program, which is a unique fusion of Computer Science and Electronics & Communications. The department has a massive intake of 180 students per annum and is accredited by the National Board of Accreditation (NBA)."
+      ]
+    },
+    {
+      "tag": "it_professional_bodies",
+      "patterns": [
+        "What professional bodies are active in IT department?",
+        "Tell me about IEEE student branch in IT department",
+        "What is ITSA in MVSR IT branch?"
+      ],
+      "responses": [
+        "The IT department is a hub for professional activities. It serves as the foundation for the MVSR IEEE student branch, which has bagged two International Awards and two State-level Awards. Additionally, the department runs 'ITSA' (Information Technology Students' Association), which organizes technical fests, mock interviews, guest lectures, and training programs to bridge industry gaps."
+      ]
+    },
+    {
+      "tag": "it_academic_focus",
+      "patterns": [
+        "How is the placement record in IT branch?",
+        "Does IT department encourage internships?",
+        "What is the focus of IT curriculum in MVSR?"
+      ],
+      "responses": [
+        "The IT curriculum is periodically updated to align with current industrial needs. The department encourages students to pursue internships in reputed organizations. Graduates from the IT branch consistently secure placements in top-tier IT companies, and many pursue higher studies at leading global universities."
+      ]
+    },
+    {
+      "tag": "it_department_hod",
+      "patterns": [
+        "Who is the HOD of IT in MVSR?",
+        "Tell me about Dr A V Krishna Prasad",
+        "Who is the current Information Technology branch Head?",
+        "IT HOD contact details"
+      ],
+      "responses": [
+        "Dr. A. V. Krishna Prasad is the Head of the Department (HOD) of Information Technology at MVSR Engineering College. He is a prominent researcher in Data Science and Machine Learning and is currently serving as the Chairman of the Computer Society of India (CSI), Hyderabad Chapter (2025–26). You can reach him at hod_it@mvsrec.edu.in."
+      ]
+    },
+    {
+      "tag": "it_hod_research_expertise",
+      "patterns": [
+        "What are the research areas of IT HOD?",
+        "Dr A V Krishna Prasad expertise",
+        "Data Science and AI research in MVSR IT"
+      ],
+      "responses": [
+        "Dr. Krishna Prasad specializes in Data Science, Machine Learning, Analytics, Big Data, IoT, and Cloud Computing. He has authored six textbooks and published over 65 research papers. He is also a recognized Ph.D. supervisor for JNTUH, Osmania, and KL University, currently mentoring multiple doctoral candidates."
+      ]
+    },
+    {
+      "tag": "it_hod_awards_leadership",
+      "patterns": [
+        "What awards did Dr A V Krishna Prasad win?",
+        "Tell me about CSI AI100K record",
+        "Professional memberships of IT HOD"
+      ],
+      "responses": [
+        "He has received several prestigious honors including the Bheeshma Acharya Award (2025), Best Teacher Award (2024), and Master Educator Award (2023). Under his leadership at CSI Hyderabad, the chapter achieved the 'CSI AI100K' world record. He is a life member of CSI, IETE, ISTE, ISOC, CSTA, and a member of ACM."
+      ]
+    },
+    {
+      "tag": "it_hod_community_contribution",
+      "patterns": [
+        "Does IT HOD mentor hackathons?",
+        "Editorial roles of Dr A V Krishna Prasad"
+      ],
+      "responses": [
+        "Dr. Krishna Prasad serves as a mentor and evaluator for national initiatives like the Smart India Hackathon and Toycathon. He is a reviewer for leading international publishers like Elsevier and McGraw-Hill and contributes to editorial boards of major journals like AIRCC and CSC."
+      ]
+    },
+    {
+      "tag": "it_faculty_senior_professors",
+      "patterns": [
+        "Who are the senior professors in MVSR IT department?",
+        "List of senior teaching staff in IT branch",
+        "Tell me about Dr A V Krishna Prasad or Dr Chepuri Samson"
+      ],
+      "responses": [
+        "The senior academic leadership of the IT department includes highly experienced members:\n1. Dr. A. V. Krishna Prasad (Professor & HOD - 26 years exp)\n2. Dr. Chepuri Samson (Professor - 26 years exp)\n3. Dr. D. B. V. Ravi Shankar (Associate Professor - 27 years exp)\n4. Dr. Vasavi Bande (Associate Professor - 19 years exp)\n5. Dr. Ugendhar Addagatla (Associate Professor - 23 years exp)."
+      ]
+    },
+    {
+      "tag": "it_faculty_phd_qualification",
+      "patterns": [
+        "How many PhD holders are teaching in IT?",
+        "List of doctorates in IT department",
+        "IT department faculty qualifications"
+      ],
+      "responses": [
+        "The IT department maintains high academic standards with multiple Doctorate (Ph.D.) faculty members: Dr. A. V. Krishna Prasad (HOD), Dr. Chepuri Samson, Dr. D. B. V. Ravi Shankar, Dr. Vasavi Bande, and Dr. Ugendhar Addagatla. A large number of other faculty are also actively pursuing their Ph.D."
+      ]
+    },
+    {
+      "tag": "it_faculty_assistant_professors",
+      "patterns": [
+        "Who are the assistant professors in IT department?",
+        "List of teaching staff in IT branch MVSR",
+        "IT department assistant professor roster"
+      ],
+      "responses": [
+        "The IT branch is supported by a large pool of dedicated Assistant Professors: Jindam Sowjanya, Kuthadi Devaki, Seelam Ch Vijaya Bhaskar, Gumpally Usha Sri, Chikkela Srujana, Marneni Dyna Balraj, Kakara Sri Lakshmi, Pisupati Karthik, K. Chandra Sekhar, Korukonda Ramya Madhavi, Durgam Muninder, Annapureddy Manasa, Parlakula Amba Bhavani, N. Nithya Lakshmi, P. Sita Sowjanya, Medishetty Swapna, Maya B. Dhone, M. Sravani, Mathangi Vasundhara, and Vanam Gopinath."
+      ]
+    },
+    {
+      "tag": "it_technical_support_staff",
+      "patterns": [
+        "Who is the technical staff in IT labs?",
+        "List of programmers in IT department",
+        "Who handles IT lab maintenance?"
+      ],
+      "responses": [
+        "The IT department's high-tech labs are managed by a skilled technical team:\n- Assistant Programmers/Assistants: B. Karunakar (22 yrs), B. Umarani (16 yrs), B. Sunitha (M.Tech, 5 yrs), and P. Vamshi Krishna.\n- Technicians: A. Nirmala (23 yrs), S. Kalyan Chakravarthi (22 yrs), and B. Prasad (20 yrs)."
+      ]
+    },
+    {
+      "tag": "it_faculty_experience_highlights",
+      "patterns": [
+        "Who is the most experienced person in IT department?",
+        "List of longest serving staff in IT branch"
+      ],
+      "responses": [
+        "The department stands on a solid foundation of experience: Dr. D. B. V. Ravi Shankar leads with 27 years of total experience, followed by HOD Dr. A. V. Krishna Prasad and Dr. Chepuri Samson with 26 years each. Among technical staff, A. Nirmala has 23 years of experience in lab management."
+      ]
+    },
+    {
+      "tag": "it_sem_1_subjects",
+      "patterns": [
+        "List subjects for IT 1st sem",
+        "Tell me IT 1st semester subjects",
+        "What are the subjects in IT 1-1?",
+        "IT first year first sem syllabus",
+        "Give me the list of 1st sem subjects for IT"
+      ],
+      "responses": [
+        "IT Semester I: 1. Mathematics-I, 2. Engineering Physics, 3. Basic Electrical Engineering, 4. Engineering Graphics & Design, 5. Engineering Physics Lab, 6. Basic Electrical Engineering Lab."
+      ]
+    },
+    {
+      "tag": "it_sem_2_subjects",
+      "patterns": [
+        "List subjects for IT 2nd sem",
+        "IT 1st year 2nd sem subjects",
+        "What are the subjects in IT 1-2?",
+        "Give me the syllabus list for IT second semester",
+        "2nd sem subjects of IT"
+      ],
+      "responses": [
+        "IT Semester II: 1. Mathematics-II, 2. Engineering Chemistry, 3. Programming for Problem Solving (C), 4. English, 5. Engineering Chemistry Lab, 6. Programming Lab, 7. English Lab, 8. Workshop."
+      ]
+    },
+    {
+      "tag": "it_sem_3_subjects",
+      "patterns": [
+        "List subjects for IT 3rd sem",
+        "IT 2nd year 1st sem syllabus",
+        "What are the subjects in IT 2-1?",
+        "IT third semester subjects list",
+        "Tell me the 2nd year IT subjects"
+      ],
+      "responses": [
+        "IT Semester III: 1. Discrete Mathematics, 2. Data Structures, 3. Computer Organization, 4. Object Oriented Programming (Java), 5. Basic Electronics, 6. Data Structures Lab, 7. Java Lab."
+      ]
+    },
+    {
+      "tag": "it_sem_4_subjects",
+      "patterns": [
+        "List subjects for IT 4th sem",
+        "IT 2nd year 2nd sem syllabus",
+        "What are the subjects in IT 2-2?",
+        "IT fourth semester subjects",
+        "Give me 4th sem IT subject details"
+      ],
+      "responses": [
+        "IT Semester IV: 1. Mathematical Foundations of CS, 2. Operating Systems, 3. Design & Analysis of Algorithms, 4. Database Management Systems, 5. Computer Networks, 6. DBMS Lab, 7. OS Lab."
+      ]
+    },
+    {
+      "tag": "it_sem_5_subjects",
+      "patterns": [
+        "List subjects for IT 5th sem",
+        "IT 3rd year 1st sem subjects",
+        "What are the subjects in IT 3-1?",
+        "IT fifth semester syllabus",
+        "What do we study in IT 3rd year 1st sem?"
+      ],
+      "responses": [
+        "IT Semester V: 1. Software Engineering, 2. Web Technologies, 3. Formal Languages & Automata Theory, 4. Artificial Intelligence, 5. Professional Elective-I, 6. Web Technologies Lab, 7. AI Lab."
+      ]
+    },
+    {
+      "tag": "it_sem_6_subjects",
+      "patterns": [
+        "List subjects for IT 6th sem",
+        "IT 3rd year 2nd sem syllabus",
+        "What are the subjects in IT 3-2?",
+        "IT sixth semester subjects",
+        "List of subjects for 3rd year 2nd sem IT"
+      ],
+      "responses": [
+        "IT Semester VI: 1. Compiler Design, 2. Machine Learning, 3. Cloud Computing, 4. Professional Elective-II, 5. Open Elective-I, 6. Machine Learning Lab, 7. Mini Project."
+      ]
+    },
+    {
+      "tag": "it_sem_7_subjects",
+      "patterns": [
+        "List subjects for IT 7th sem",
+        "IT 4th year 1st sem subjects",
+        "What are the subjects in IT 4-1?",
+        "IT seventh semester syllabus",
+        "Final year 1st sem IT subject list"
+      ],
+      "responses": [
+        "IT Semester VII: 1. Network Security, 2. Data Science, 3. Professional Elective-III, 4. Professional Elective-IV, 5. Open Elective-II, 6. Data Science Lab."
+      ]
+    },
+    {
+      "tag": "it_sem_8_subjects",
+      "patterns": [
+        "List subjects for IT 8th sem",
+        "IT 4th year 2nd sem subjects",
+        "What are the subjects in IT 4-2?",
+        "IT last semester subjects",
+        "Give me final sem subjects for IT"
+      ],
+      "responses": [
+        "IT Semester VIII: 1. Professional Elective-V, 2. Open Elective-III, 3. Technical Seminar, 4. Major Project Phase-II."
+      ]
+    },
+    {
+      "tag": "automobile_dept_overview",
+      "patterns": [
+        "Tell me about Automobile Engineering in MVSR",
+        "When was Automobile branch started in MVSR?",
+        "Is Automobile engineering intake available in MVSR?",
+        "History of Auto branch in MVSR"
+      ],
+      "responses": [
+        "The B.E. program in Automobile Engineering at MVSR Engineering College was established in 2009, making it the first college in Telangana to offer this course. Initially, it was part of the Mechanical Engineering department, and from 2017-18, it became a separate department. Please note: There is no current intake for this program."
+      ]
+    },
+    {
+      "tag": "auto_student_achievements",
+      "patterns": [
+        "What student competitions do Auto students participate in?",
+        "SAE BAJA and Automobile engineering MVSR",
+        "What projects do Automobile students do?",
+        "Automobile branch achievements"
+      ],
+      "responses": [
+        "Automobile students are highly active in technical national-level competitions like SAE-BAJA, EFFICYCLE, SUPRA, and GOKART. The department holds a proud legacy, including an All-India 10th Rank in SAE BAJA-2019, and consistently encourages students to build innovative working systems for their final year projects."
+      ]
+    },
+    {
+      "tag": "auto_vision_mission",
+      "patterns": [
+        "What is the vision of Automobile department?",
+        "Mission of MVSR Automobile engineering",
+        "Vision and mission of Auto branch"
+      ],
+      "responses": [
+        "Vision: To produce professionally confident and responsible engineers skilled in vehicle design, manufacturing, and testing to meet global automotive industry needs. Mission: Focuses on laying a sound foundation in mechanics, thermal sciences, and design, while fostering experimental learning and research to address contemporary industrial challenges."
+      ]
+    },
+    {
+      "tag": "auto_academic_scope",
+      "patterns": [
+        "What can I do after BE Automobile Engineering?",
+        "Is Automobile engineering eligible for PG in Mechanical?",
+        "Career scope of BE Automobile Engg"
+      ],
+      "responses": [
+        "Graduates of the B.E. (Automobile Engg.) program are eligible for PG specializations in both Automobile Engineering and Mechanical Engineering, providing them with a broad spectrum of career opportunities in the automotive and manufacturing sectors."
+      ]
+    },
+    {
+      "tag": "auto_department_hod",
+      "patterns": [
+        "Who is the HOD of Automobile Engineering in MVSR?",
+        "Tell me about Dr G Srinivasa Sarma",
+        "Automobile HOD contact details and email"
+      ],
+      "responses": [
+        "Dr. Gangaraju Srinivasa Sarma is the Head of the Department (HOD) of Automobile Engineering at MVSR Engineering College. You can contact him at hod_auto@mvsrec.edu.in."
+      ]
+    },
+    {
+      "tag": "auto_hod_background",
+      "patterns": [
+        "What are the qualifications of Auto HOD?",
+        "Experience of Dr G Srinivasa Sarma",
+        "Did Auto HOD work at Intel?"
+      ],
+      "responses": [
+        "Dr. Sarma graduated from Bapatla Engineering College and completed his M.Tech from JNTU Ananthapur. He holds a Ph.D. from Osmania University. Beyond academia, he has impressive industry experience, including working as a Graduate Engineer Trainee at Voltas and a Systems Analyst at MK Universal LLC (Texas), where he developed commercial code for Intel Corp in Nano-metrology."
+      ]
+    },
+    {
+      "tag": "auto_hod_research_expertise",
+      "patterns": [
+        "Research interests of Automobile HOD",
+        "What does Dr G Srinivasa Sarma teach?",
+        "AI and machine learning expertise of Auto HOD"
+      ],
+      "responses": [
+        "His research interests are diverse, spanning Combustion, Heat Transfer, Gasification, Aerothermal heating, Fluid mechanics, and Artificial Intelligence. He is passionate about developing AI/Machine Learning algorithms using Python and has authored about 20 technical papers."
+      ]
+    },
+    {
+      "tag": "auto_hod_awards",
+      "patterns": [
+        "What awards did Auto HOD receive?",
+        "Best teacher award MVSR Automobile HOD",
+        "Is Auto HOD a member of SAE?"
+      ],
+      "responses": [
+        "Dr. Sarma has a decorated career with several accolades, including three 'Best Teacher' awards at MVSREC, the 'Life-time Best Teacher Award' by Matrusri Education Society, and the 'Best Teacher Award' from Cognizant (2014-15). He is also an active member of SAE and the Indian Combustion Society."
+      ]
+    },
+    {
+      "tag": "auto_faculty_teaching",
+      "patterns": [
+        "Who are the faculty members in Automobile engineering?",
+        "List of teaching staff in MVSR Auto branch",
+        "Who is the HOD and professors of Auto department?"
+      ],
+      "responses": [
+        "The Automobile Engineering department faculty roster includes:\n1. Dr. Gangaraju Srinivasa Sarma (Professor & HOD - 32 years exp)\n2. Mr. Mongolla Pandarinath (Assistant Prof - 16 years exp)\n3. Mr. Tokachichu Murali Mohan Raju (Assistant Prof - 27 years exp)\n4. Mr. Malikasab Bagawan (Assistant Prof - 10 years exp)\n5. Mr. Gundagani Saidulu (Assistant Prof - 9 years exp)\n6. Mr. Pranav Ravindran Nair (Assistant Prof - 9 years exp)."
+      ]
+    },
+    {
+      "tag": "auto_technical_support_staff",
+      "patterns": [
+        "Who is the technical or lab staff in Auto department?",
+        "List of lab technicians in Automobile engineering",
+        "Support staff details for Auto branch MVSR"
+      ],
+      "responses": [
+        "The department's practical and administrative wings are supported by:\n- Lab Technicians (III): Mr. T. Rajesh (16 years exp) and Mr. Monangiri Brahmendra Chary (27 years exp).\n- Administrative/Support: Mr. Jupudi Vasanth (Admin Asst), Ms. P. Madhavi (Senior Asst - 31 years exp), and Mr. M. Seetharam (Attender)."
+      ]
+    },
+    {
+      "tag": "auto_faculty_experience_highlights",
+      "patterns": [
+        "Who has the highest experience in Auto department?",
+        "Senior most staff in Automobile branch",
+        "Auto department experience summary"
+      ],
+      "responses": [
+        "Seniority and expertise lead the department: Ms. P. Madhavi (Senior Asst) brings 31 years of experience, followed by HOD Dr. G. Srinivasa Sarma with 32 years, and Mr. Monangiri Brahmendra Chary with 27 years. This blend of senior mentorship and technical expertise forms the core of the AED unit."
+      ]
+    },
+    {
+      "tag": "auto_sem_1_subjects",
+      "patterns": [
+        "List subjects for Auto 1st sem",
+        "What are Auto 1st year 1st sem subjects?"
+      ],
+      "responses": [
+        "Automobile Semester I: 1. Mathematics-I, 2. Engineering Physics, 3. Basic Electrical Engineering, 4. Engineering Graphics & Design, 5. Engineering Physics Lab, 6. Basic Electrical Engineering Lab."
+      ]
+    },
+    {
+      "tag": "auto_sem_2_subjects",
+      "patterns": [
+        "List subjects for Auto 2nd sem",
+        "What are Auto 1st year 2nd sem subjects?"
+      ],
+      "responses": [
+        "Automobile Semester II: 1. Mathematics-II, 2. Engineering Chemistry, 3. Programming for Problem Solving (C), 4. English, 5. Engineering Chemistry Lab, 6. Programming Lab, 7. English Lab, 8. Workshop."
+      ]
+    },
+    {
+      "tag": "auto_sem_3_subjects",
+      "patterns": [
+        "List subjects for Auto 3rd sem",
+        "What are Auto 2nd year 1st sem subjects?"
+      ],
+      "responses": [
+        "Automobile Semester III: 1. Mathematics-III, 2. Mechanics of Solids, 3. Thermodynamics, 4. Metallurgy & Material Science, 5. Manufacturing Processes, 6. Mechanical Engineering Lab-I."
+      ]
+    },
+    {
+      "tag": "auto_sem_4_subjects",
+      "patterns": [
+        "List subjects for Auto 4th sem",
+        "What are Auto 2nd year 2nd sem subjects?"
+      ],
+      "responses": [
+        "Automobile Semester IV: 1. Kinematics of Machinery, 2. Thermal Engineering-I, 3. Fluid Mechanics & Hydraulic Machinery, 4. Manufacturing Technology, 5. Environmental Science, 6. Mechanical Engineering Lab-II."
+      ]
+    },
+    {
+      "tag": "auto_sem_5_subjects",
+      "patterns": [
+        "List subjects for Auto 5th sem",
+        "What are Auto 3rd year 1st sem subjects?"
+      ],
+      "responses": [
+        "Automobile Semester V: 1. Dynamics of Machinery, 2. Thermal Engineering-II, 3. Machine Design-I, 4. Metrology & Machine Tools, 5. Managerial Economics & Accountancy, 6. Machine Tools Lab."
+      ]
+    },
+    {
+      "tag": "auto_sem_6_subjects",
+      "patterns": [
+        "List subjects for Auto 6th sem",
+        "What are Auto 3rd year 2nd sem subjects?"
+      ],
+      "responses": [
+        "Automobile Semester VI: 1. Machine Design-II, 2. Automotive Engines, 3. Heat Transfer, 4. Professional Elective-I (e.g., Electric Vehicles), 5. Open Elective-I, 6. Thermal Engineering Lab."
+      ]
+    },
+    {
+      "tag": "auto_sem_7_subjects",
+      "patterns": [
+        "List subjects for Auto 7th sem",
+        "What are Auto 4th year 1st sem subjects?"
+      ],
+      "responses": [
+        "Automobile Semester VII: 1. Automotive Chassis & Suspension, 2. Vehicle Dynamics, 3. Professional Elective-II, 4. Professional Elective-III, 5. Open Elective-II, 6. Automotive Lab."
+      ]
+    },
+    {
+      "tag": "auto_sem_8_subjects",
+      "patterns": [
+        "List subjects for Auto 8th sem",
+        "What are Auto 4th year 2nd sem subjects?"
+      ],
+      "responses": [
+        "Automobile Semester VIII: 1. Professional Elective-IV, 2. Professional Elective-V, 3. Open Elective-III, 4. Technical Seminar, 5. Major Project Phase-II."
+      ]
+    },
+    {
+      "tag": "aiml_sem_1_subjects",
+      "patterns": [
+        "List subjects for AI/ML 1st sem",
+        "What are CSE AI/ML 1st year 1st sem subjects?",
+        "1st sem subjects mawa"
+      ],
+      "responses": [
+        "CSE AI/ML Semester I: 1. Mathematics-I, 2. Engineering Chemistry, 3. Programming for Problem Solving (Python), 4. Basic Electrical Engineering, 5. Engineering Chemistry Lab, 6. Python Programming Lab, 7. BEE Lab."
+      ]
+    },
+    {
+      "tag": "aiml_sem_2_subjects",
+      "patterns": [
+        "List subjects for AI/ML 2nd sem",
+        "What are CSE AI/ML 1st year 2nd sem subjects?",
+        "2nd sem syllabus"
+      ],
+      "responses": [
+        "CSE AI/ML Semester II: 1. Mathematics-II, 2. Engineering Physics, 3. Data Structures using C, 4. English, 5. Engineering Graphics & Design, 6. Engineering Physics Lab, 7. Data Structures Lab, 8. English Lab."
+      ]
+    },
+    {
+      "tag": "aiml_sem_3_subjects",
+      "patterns": [
+        "List subjects for AI/ML 3rd sem",
+        "What are CSE AI/ML 2nd year 1st sem subjects?",
+        "3rd sem subjects"
+      ],
+      "responses": [
+        "CSE AI/ML Semester III: 1. Discrete Mathematics, 2. Computer Organization & Architecture, 3. Database Management Systems, 4. Object Oriented Programming (Java), 5. AI/ML Foundations, 6. DBMS Lab, 7. Java Lab."
+      ]
+    },
+    {
+      "tag": "aiml_sem_4_subjects",
+      "patterns": [
+        "List subjects for AI/ML 4th sem",
+        "What are CSE AI/ML 2nd year 2nd sem subjects?",
+        "4th sem syllabus"
+      ],
+      "responses": [
+        "CSE AI/ML Semester IV: 1. Probability & Statistics, 2. Design and Analysis of Algorithms, 3. Operating Systems, 4. Artificial Intelligence, 5. Machine Learning, 6. AI & ML Lab, 7. OS Lab."
+      ]
+    },
+    {
+      "tag": "aiml_sem_5_subjects",
+      "patterns": [
+        "List subjects for AI/ML 5th sem",
+        "What are CSE AI/ML 3rd year 1st sem subjects?",
+        "5th sem subjects"
+      ],
+      "responses": [
+        "CSE AI/ML Semester V: 1. Formal Languages & Automata Theory, 2. Software Engineering, 3. Deep Learning, 4. Natural Language Processing, 5. Professional Elective-I, 6. Deep Learning Lab, 7. NLP Lab."
+      ]
+    },
+    {
+      "tag": "aiml_sem_6_subjects",
+      "patterns": [
+        "List subjects for AI/ML 6th sem",
+        "What are CSE AI/ML 3rd year 2nd sem subjects?",
+        "6th sem syllabus"
+      ],
+      "responses": [
+        "CSE AI/ML Semester VI: 1. Computer Networks, 2. Data Mining & Warehousing, 3. Reinforcement Learning, 4. Professional Elective-II, 5. Open Elective-I, 6. Computer Networks Lab, 7. Mini Project."
+      ]
+    },
+    {
+      "tag": "aiml_sem_7_subjects",
+      "patterns": [
+        "List subjects for AI/ML 7th sem",
+        "What are CSE AI/ML 4th year 1st sem subjects?",
+        "7th sem subjects"
+      ],
+      "responses": [
+        "CSE AI/ML Semester VII: 1. Big Data Analytics, 2. Computer Vision, 3. Professional Elective-III, 4. Professional Elective-IV, 5. Open Elective-II, 6. Big Data & Vision Lab, 7. Major Project Phase-I."
+      ]
+    },
+    {
+      "tag": "aiml_sem_8_subjects",
+      "patterns": [
+        "List subjects for AI/ML 8th sem",
+        "What are CSE AI/ML 4th year 2nd sem subjects?",
+        "8th sem syllabus"
+      ],
+      "responses": [
+        "CSE AI/ML Semester VIII: 1. Professional Elective-V, 2. Professional Elective-VI, 3. Open Elective-III, 4. Technical Seminar, 5. Major Project Phase-II."
+      ]
+    },
+    {
+      "tag": "ds_sem_1_subjects",
+      "patterns": [
+        "List subjects for DS 1st sem",
+        "What are CSE Data Science 1st year 1st sem subjects?",
+        "Data Science 1st sem subjects mawa"
+      ],
+      "responses": [
+        "CSE Data Science Semester I: 1. Mathematics-I, 2. Engineering Physics, 3. Programming for Problem Solving (C), 4. Basic Electrical Engineering, 5. Engineering Physics Lab, 6. Programming Lab, 7. BEE Lab."
+      ]
+    },
+    {
+      "tag": "ds_sem_2_subjects",
+      "patterns": [
+        "List subjects for DS 2nd sem",
+        "What are CSE Data Science 1st year 2nd sem subjects?",
+        "DS 2nd sem syllabus"
+      ],
+      "responses": [
+        "CSE Data Science Semester II: 1. Mathematics-II, 2. Engineering Chemistry, 3. Python Programming, 4. English, 5. Engineering Graphics & Design, 6. Engineering Chemistry Lab, 7. Python Lab, 8. English Lab."
+      ]
+    },
+    {
+      "tag": "ds_sem_3_subjects",
+      "patterns": [
+        "List subjects for DS 3rd sem",
+        "What are CSE Data Science 2nd year 1st sem subjects?",
+        "DS 3rd sem subjects"
+      ],
+      "responses": [
+        "CSE Data Science Semester III: 1. Discrete Mathematics, 2. Data Structures, 3. Mathematical Foundations for Data Science, 4. Computer Organization & Architecture, 5. Object Oriented Programming (Java), 6. Data Structures Lab, 7. Java Lab."
+      ]
+    },
+    {
+      "tag": "ds_sem_4_subjects",
+      "patterns": [
+        "List subjects for DS 4th sem",
+        "What are CSE Data Science 2nd year 2nd sem subjects?",
+        "DS 4th sem syllabus"
+      ],
+      "responses": [
+        "CSE Data Science Semester IV: 1. Probability & Statistics, 2. Database Management Systems, 3. Design and Analysis of Algorithms, 4. Operating Systems, 5. Data Science with Python, 6. DBMS Lab, 7. Data Science Lab."
+      ]
+    },
+    {
+      "tag": "ds_sem_5_subjects",
+      "patterns": [
+        "List subjects for DS 5th sem",
+        "What are CSE Data Science 3rd year 1st sem subjects?",
+        "DS 5th sem subjects"
+      ],
+      "responses": [
+        "CSE Data Science Semester V: 1. Machine Learning, 2. Software Engineering, 3. Data Wrangling & Visualization, 4. Exploratory Data Analysis, 5. Professional Elective-I, 6. Machine Learning Lab, 7. EDA Lab."
+      ]
+    },
+    {
+      "tag": "ds_sem_6_subjects",
+      "patterns": [
+        "List subjects for DS 6th sem",
+        "What are CSE Data Science 3rd year 2nd sem subjects?",
+        "DS 6th sem syllabus"
+      ],
+      "responses": [
+        "CSE Data Science Semester VI: 1. Deep Learning, 2. Big Data Analytics, 3. Cloud Computing, 4. Professional Elective-II, 5. Open Elective-I, 6. Deep Learning Lab, 7. Big Data Lab, 8. Mini Project."
+      ]
+    },
+    {
+      "tag": "ds_sem_7_subjects",
+      "patterns": [
+        "List subjects for DS 7th sem",
+        "What are CSE Data Science 4th year 1st sem subjects?",
+        "DS 7th sem subjects"
+      ],
+      "responses": [
+        "CSE Data Science Semester VII: 1. Business Intelligence, 2. Predictive Analytics, 3. Professional Elective-III, 4. Professional Elective-IV, 5. Open Elective-II, 6. Analytics Lab, 7. Major Project Phase-I."
+      ]
+    },
+    {
+      "tag": "ds_sem_8_subjects",
+      "patterns": [
+        "List subjects for DS 8th sem",
+        "What are CSE Data Science 4th year 2nd sem subjects?",
+        "DS 8th sem syllabus"
+      ],
+      "responses": [
+        "CSE Data Science Semester VIII: 1. Professional Elective-V, 2. Professional Elective-VI, 3. Open Elective-III, 4. Technical Seminar, 5. Major Project Phase-II."
+      ]
+    },
+    {
+      "tag": "iot_cs_sem_1_subjects",
+      "patterns": [
+        "List subjects for IoT and Cyber 1st sem",
+        "What are CSE IoT/CS 1st year 1st sem subjects?",
+        "IoT and Cyber Security 1st sem syllabus mawa",
+        "CSIOT 1st sem subjects",
+        "CS subjects for 1st sem"
+      ],
+      "responses": [
+        "CSE IoT & Cyber Security Semester I: 1. Matrices and Calculus, 2. Engineering Physics, 3. Programming for Problem Solving (C), 4. Basic Electrical Engineering, 5. Engineering Graphics & Design, 6. Physics Lab, 7. Programming Lab, 8. BEE Lab."
+      ]
+    },
+    {
+      "tag": "iot_cs_sem_2_subjects",
+      "patterns": [
+        "List subjects for IoT and Cyber 2nd sem",
+        "What are CSE IoT/CS 1st year 2nd sem subjects?",
+        "IoT & CS 2nd sem subjects",
+        "Cyber Security 2nd sem syllabus",
+        "CSIOT 2nd sem"
+      ],
+      "responses": [
+        "CSE IoT & Cyber Security Semester II: 1. Ordinary Differential Equations and Vector Calculus, 2. Engineering Chemistry, 3. Data Structures, 4. English for Skill Enhancement, 5. Python Programming Lab, 6. Chemistry Lab, 7. Data Structures Lab, 8. English Lab."
+      ]
+    },
+    {
+      "tag": "iot_cs_sem_3_subjects",
+      "patterns": [
+        "List subjects for IoT and Cyber 3rd sem",
+        "What are CSE IoT/CS 2nd year 1st sem subjects?",
+        "3rd sem subjects mawa for IoT and CS",
+        "Cyber Security 2nd year 1st sem syllabus"
+      ],
+      "responses": [
+        "CSE IoT & Cyber Security Semester III: 1. Computer Organization and Architecture, 2. Object Oriented Programming through Java, 3. Mathematical and Statistical Foundations, 4. Software Engineering, 5. Database Management Systems, 6. Java Lab, 7. DBMS Lab."
+      ]
+    },
+    {
+      "tag": "iot_cs_sem_4_subjects",
+      "patterns": [
+        "List subjects for IoT and Cyber 4th sem",
+        "What are CSE IoT/CS 2nd year 2nd sem subjects?",
+        "4th sem syllabus for Cyber and IoT",
+        "IoT 4th sem subjects"
+      ],
+      "responses": [
+        "CSE IoT & Cyber Security Semester IV: 1. Discrete Mathematics, 2. Design and Analysis of Algorithms, 3. Operating Systems, 4. Computer Networks, 5. Introduction to IoT, 6. OS Lab, 7. Computer Networks Lab, 8. IoT Lab."
+      ]
+    },
+    {
+      "tag": "iot_cs_sem_5_subjects",
+      "patterns": [
+        "List subjects for IoT and Cyber 5th sem",
+        "What are CSE IoT/CS 3rd year 1st sem subjects?",
+        "5th sem subjects for Cyber Security",
+        "IoT 3rd year 1st sem"
+      ],
+      "responses": [
+        "CSE IoT & Cyber Security Semester V: 1. Cryptography & Network Security, 2. Formal Languages and Automata Theory, 3. Wireless Sensor Networks, 4. Professional Elective-I, 5. Open Elective-I, 6. Network Security Lab, 7. WSN Lab."
+      ]
+    },
+    {
+      "tag": "iot_cs_sem_6_subjects",
+      "patterns": [
+        "List subjects for IoT and Cyber 6th sem",
+        "What are CSE IoT/CS 3rd year 2nd sem subjects?",
+        "6th sem syllabus for IoT and Cyber",
+        "Cyber Security 6th sem subjects"
+      ],
+      "responses": [
+        "CSE IoT & Cyber Security Semester VI: 1. Blockchain Technology, 2. Cyber Security, 3. Embedded Systems, 4. Professional Elective-II, 5. Open Elective-II, 6. Blockchain Lab, 7. Embedded Systems Lab, 8. Mini Project."
+      ]
+    },
+    {
+      "tag": "iot_cs_sem_7_subjects",
+      "patterns": [
+        "List subjects for IoT and Cyber 7th sem",
+        "What are CSE IoT/CS 4th year 1st sem subjects?",
+        "7th sem subjects for Cyber and IoT",
+        "IoT 4th year 1st sem syllabus"
+      ],
+      "responses": [
+        "CSE IoT & Cyber Security Semester VII: 1. Cloud Computing, 2. Ad-hoc & Sensor Networks, 3. Professional Elective-III, 4. Professional Elective-IV, 5. Open Elective-III, 6. Cloud Computing Lab, 7. Major Project Phase-I."
+      ]
+    },
+    {
+      "tag": "iot_cs_sem_8_subjects",
+      "patterns": [
+        "List subjects for IoT and Cyber 8th sem",
+        "What are CSE IoT/CS 4th year 2nd sem subjects?",
+        "8th sem syllabus mawa",
+        "Cyber Security final sem subjects"
+      ],
+      "responses": [
+        "CSE IoT & Cyber Security Semester VIII: 1. Professional Elective-V, 2. Professional Elective-VI, 3. Open Elective-IV, 4. Technical Seminar, 5. Major Project Phase-II."
+      ]
+    },
+    {
+      "tag": "csit_sem_1_subjects",
+      "patterns": [
+        "List subjects for CSIT 1st sem",
+        "What are CSIT 1st year 1st sem subjects?",
+        "CSIT 1st sem subjects mawa",
+        "Computer Science and Information Technology 1st sem"
+      ],
+      "responses": [
+        "CSIT Semester I: 1. Matrices and Calculus, 2. Engineering Physics, 3. Programming for Problem Solving (C), 4. Basic Electrical Engineering, 5. Engineering Graphics & Design, 6. Physics Lab, 7. Programming Lab, 8. BEE Lab."
+      ]
+    },
+    {
+      "tag": "csit_sem_2_subjects",
+      "patterns": [
+        "List subjects for CSIT 2nd sem",
+        "What are CSIT 1st year 2nd sem subjects?",
+        "CSIT 2nd sem syllabus mawa",
+        "CSIT 1st year 2nd sem"
+      ],
+      "responses": [
+        "CSIT Semester II: 1. Ordinary Differential Equations and Vector Calculus, 2. Engineering Chemistry, 3. Data Structures, 4. English for Skill Enhancement, 5. Python Programming Lab, 6. Chemistry Lab, 7. Data Structures Lab, 8. English Lab."
+      ]
+    },
+    {
+      "tag": "csit_sem_3_subjects",
+      "patterns": [
+        "List subjects for CSIT 3rd sem",
+        "What are CSIT 2nd year 1st sem subjects?",
+        "3rd sem subjects for CSIT",
+        "CSIT 2nd year 1st sem syllabus"
+      ],
+      "responses": [
+        "CSIT Semester III: 1. Computer Organization and Architecture, 2. Object Oriented Programming through Java, 3. Mathematical and Statistical Foundations, 4. Software Engineering, 5. Database Management Systems, 6. Java Lab, 7. DBMS Lab."
+      ]
+    },
+    {
+      "tag": "csit_sem_4_subjects",
+      "patterns": [
+        "List subjects for CSIT 4th sem",
+        "What are CSIT 2nd year 2nd sem subjects?",
+        "4th sem syllabus for CSIT",
+        "CSIT 4th sem subjects"
+      ],
+      "responses": [
+        "CSIT Semester IV: 1. Discrete Mathematics, 2. Design and Analysis of Algorithms, 3. Operating Systems, 4. Computer Networks, 5. Web Technologies, 6. OS Lab, 7. Computer Networks Lab, 8. Web Technologies Lab."
+      ]
+    },
+    {
+      "tag": "csit_sem_5_subjects",
+      "patterns": [
+        "List subjects for CSIT 5th sem",
+        "What are CSIT 3rd year 1st sem subjects?",
+        "CSIT 5th sem subjects",
+        "CSIT 3rd year 1st sem syllabus"
+      ],
+      "responses": [
+        "CSIT Semester V: 1. Formal Languages and Automata Theory, 2. Data Science, 3. Cryptography & Network Security, 4. Professional Elective-I, 5. Open Elective-I, 6. Data Science Lab, 7. Network Security Lab."
+      ]
+    },
+    {
+      "tag": "csit_sem_6_subjects",
+      "patterns": [
+        "List subjects for CSIT 6th sem",
+        "What are CSIT 3rd year 2nd sem subjects?",
+        "6th sem syllabus for CSIT",
+        "CSIT 6th sem subjects"
+      ],
+      "responses": [
+        "CSIT Semester VI: 1. Artificial Intelligence, 2. Distributed Systems, 3. Information Security, 4. Professional Elective-II, 5. Open Elective-II, 6. AI Lab, 7. Information Security Lab, 8. Mini Project."
+      ]
+    },
+    {
+      "tag": "csit_sem_7_subjects",
+      "patterns": [
+        "List subjects for CSIT 7th sem",
+        "What are CSIT 4th year 1st sem subjects?",
+        "7th sem subjects for CSIT",
+        "CSIT 4th year 1st sem syllabus"
+      ],
+      "responses": [
+        "CSIT Semester VII: 1. Cloud Computing, 2. Machine Learning, 3. Professional Elective-III, 4. Professional Elective-IV, 5. Open Elective-III, 6. Cloud Computing Lab, 7. Major Project Phase-I."
+      ]
+    },
+    {
+      "tag": "csit_sem_8_subjects",
+      "patterns": [
+        "List subjects for CSIT 8th sem",
+        "What are CSIT 4th year 2nd sem subjects?",
+        "8th sem syllabus mawa for CSIT",
+        "CSIT final sem subjects"
+      ],
+      "responses": [
+        "CSIT Semester VIII: 1. Professional Elective-V, 2. Professional Elective-VI, 3. Open Elective-IV, 4. Technical Seminar, 5. Major Project Phase-II."
+      ]
+    },
+    {
+      "tag": "college_intake_overview",
+      "patterns": [
+        "What is the total intake of the college?",
+        "Branch wise intake details mawa",
+        "How many seats are there in each branch?",
+        "College intake and sections list"
+      ],
+      "responses": [
+        "MVSR Engineering College has a total intake of around 1140-1200 students across various B.E. branches. Major branches like CSE have the highest intake, while specialized branches have specific seat allocations."
+      ]
+    },
+    {
+      "tag": "cse_intake",
+      "patterns": [
+        "CSE intake and sections",
+        "How many seats in CSE?",
+        "CSE lo enni sections unnay mawa?",
+        "Intake for Computer Science"
+      ],
+      "responses": [
+        "CSE branch has an intake of 180 seats with 3 sections (Section A, B, and C)."
+      ]
+    },
+    {
+      "tag": "aiml_ds_intake",
+      "patterns": [
+        "What is the intake for AI/ML and Data Science?",
+        "AI/ML and DS seats count",
+        "Enni seats unnay AIML and DS lo?",
+        "Intake for CSE AI/ML and CSE DS"
+      ],
+      "responses": [
+        "CSE (AI/ML) has an intake of 120 seats (2 sections) and CSE (Data Science) also has an intake of 120 seats (2 sections)."
+      ]
+    },
+    {
+      "tag": "it_csit_intake",
+      "patterns": [
+        "Information Technology intake mawa",
+        "How many seats in IT and CSIT?",
+        "IT and CSIT intake details",
+        "Enni sections unnay IT lo?"
+      ],
+      "responses": [
+        "IT branch has an intake of 120 seats (2 sections) and CSIT has an intake of 60 seats (1 section)."
+      ]
+    },
+    {
+      "tag": "ece_eee_intake",
+      "patterns": [
+        "ECE and EEE intake details",
+        "How many seats in ECE?",
+        "EEE intake and sections",
+        "ECE lo enni seats unnay mawa?"
+      ],
+      "responses": [
+        "ECE has a large intake of 180 seats (3 sections), while EEE has an intake of 60 seats (1 section)."
+      ]
+    },
+    {
+      "tag": "mech_civil_auto_intake",
+      "patterns": [
+        "Mechanical and Civil intake",
+        "Automobile engineering seats mawa",
+        "How many seats in Mech, Civil, and Auto?",
+        "Intake for core branches"
+      ],
+      "responses": [
+        "Mechanical Engineering has 120 seats (2 sections), Civil Engineering has 60 seats (1 section), and Automobile Engineering has 60 seats (1 section)."
+      ]
+    },
+    {
+      "tag": "be_fee_structure",
+      "patterns": [
+        "What is the fee for B.E?",
+        "B.Tech fee structure",
+        "How much is the tuition fee for B.E?",
+        "Engineering course fee details"
+      ],
+      "responses": [
+        "The tuition fee for B.E (All Branches) is ₹1,30,000 per annum. Additionally, students need to pay a Special Fee of ₹5,500 and a one-time Admission Fee of ₹500."
+      ]
+    },
+    {
+      "tag": "me_mtech_fee_structure",
+      "patterns": [
+        "M.Tech fee details",
+        "How much is the fee for M.E?",
+        "Post graduation tuition fee",
+        "M.E/M.Tech fee structure"
+      ],
+      "responses": [
+        "The tuition fee for M.E/M.Tech programs is ₹1,00,000 per annum for the Convenor quota. For the sponsored category, the fee is approximately ₹1,20,000 per annum."
+      ]
+    },
+    {
+      "tag": "mba_fee_structure",
+      "patterns": [
+        "What is the MBA fee structure?",
+        "How much does MBA cost?",
+        "MBA tuition fee details",
+        "Fees for MBA course"
+      ],
+      "responses": [
+        "The tuition fee for the MBA program is ₹70,000 per annum. Other university and special fees are applicable as per college norms."
+      ]
+    },
+    {
+      "tag": "university_fee_details",
+      "patterns": [
+        "What is the Osmania University fee?",
+        "Are there any extra fees?",
+        "University common services fee",
+        "Recognition and exam fee details"
+      ],
+      "responses": [
+        "Apart from the tuition fee, students must pay the Osmania University (OU) Common Services Fee. For 1st-year students, this is approximately ₹2,500 to ₹3,000, which includes recognition and other one-time charges."
+      ]
+    },
+    {
+      "tag": "fee_payment_mode",
+      "patterns": [
+        "How can I pay the college fee?",
+        "Online fee payment options",
+        "Fee payment methods",
+        "Is there a fine for late payment?"
+      ],
+      "responses": [
+        "Fees can be paid through Demand Draft (DD) or via the online payment portal/bank transfer as specified by the college office. Late payments may attract a daily fine after the stipulated deadline."
+      ]
+    },
+    {
+      "tag": "be_eligibility",
+      "patterns": [
+        "Eligibility for B.E",
+        "How to get admission in B.E?",
+        "B.Tech eligibility criteria",
+        "What are the requirements for B.E admission?"
+      ],
+      "responses": [
+        "For B.E admission, candidates must have passed Intermediate (MPC) from the Board of Intermediate Education, Telangana, or an equivalent recognized exam. 70% of seats (Category A) are filled via TSEAMCET counseling based on merit, while the remaining 30% (Category B) are filled by the college as per Government guidelines."
+      ]
+    },
+    {
+      "tag": "me_mtech_eligibility",
+      "patterns": [
+        "M.Tech eligibility requirements",
+        "How to join M.E in MVSR?",
+        "Qualification for M.E/M.Tech",
+        "PG admission criteria"
+      ],
+      "responses": [
+        "Admission to M.E/M.Tech requires a Bachelor's degree in Engineering/Technology (B.E/B.Tech) or equivalent. Candidates must have a valid GATE or PGECET score for the Convenor quota. Sponsored category applicants need 55% in their qualifying degree and must apply to the college directly."
+      ]
+    },
+    {
+      "tag": "mba_eligibility",
+      "patterns": [
+        "MBA eligibility criteria",
+        "How to get seat in MBA?",
+        "Requirements for MBA admission",
+        "ICET rank for MBA"
+      ],
+      "responses": [
+        "For MBA, candidates need a bachelor's degree in any field with at least 45% aggregate marks and must qualify in the TS ICET. 70% of seats are allocated based on ICET rank through the Convener, while 30% are filled under Management/NRI quota."
+      ]
+    },
+    {
+      "tag": "category_b_admission",
+      "patterns": [
+        "What is Category B admission?",
+        "Management quota seats",
+        "How to apply for 30% quota?",
+        "Category B notification details"
+      ],
+      "responses": [
+        "Category B seats represent 30% of the total intake in each branch. These seats are filled by the college management following official notifications and guidelines issued by the Telangana Government."
+      ]
+    },
+    {
+      "tag": "student_welfare_overview",
+      "patterns": [
+        "What is student welfare in MVSR?",
+        "Tell me about student well-being and services",
+        "Student services and satisfaction details",
+        "What factors are included in student welfare?"
+      ],
+      "responses": [
+        "Student welfare is a broad term focusing on students' social well-being and satisfaction. It includes non-academic factors and support from academic staff and the environment to ensure better academic success."
+      ]
+    },
+    {
+      "tag": "anti_ragging_measures",
+      "patterns": [
+        "Is ragging allowed in the college?",
+        "What are the anti-ragging measures?",
+        "Tell me about the anti-ragging committee",
+        "What happens if someone involves in ragging?",
+        "Zero tolerance policy"
+      ],
+      "responses": [
+        "MVSR has a zero-tolerance policy toward ragging. An Anti-Ragging Committee and Squad conduct surprise monitors daily. Any incident of ragging will result in an FIR with the local police and strict measures like expulsion from the college."
+      ]
+    },
+    {
+      "tag": "cultural_literary_activities",
+      "patterns": [
+        "What are the cultural events in college?",
+        "Tell me about Sangamam",
+        "Are there any music or art clubs?",
+        "What is Spandana magazine?",
+        "Extra-curricular activities details"
+      ],
+      "responses": [
+        "The college organizes 'SANGAMAM,' a cultural forum for fine arts, dramatics, dance, and music. It also has a popular music club and an annual magazine called 'SPANDANA' that reflects students' creativity."
+      ]
+    },
+    {
+      "tag": "student_clubs_organizations",
+      "patterns": [
+        "What are the student clubs in MVSR?",
+        "List of welfare organizations and councils",
+        "NCC and NSS details",
+        "What is Digital Wellbeing Council?"
+      ],
+      "responses": [
+        "The college hosts various clubs and councils including the Digital Wellbeing Council, NCC (National Cadet Corps), NSS (National Service Scheme), SAE BAJA, FUEL, and initiatives like UBA (Unnat Bharat Abhiyan) and EBSB (Ek Bharat Shrestha Bharat)."
+      ]
+    },
+    {
+      "tag": "reporting_ragging",
+      "patterns": [
+        "How to report ragging?",
+        "Who to contact for ragging issues?",
+        "Anti-ragging contact numbers"
+      ],
+      "responses": [
+        "Boards and hoardings are placed around the campus with the names and telephone numbers of officials to be contacted in case of any ragging incidents."
+      ]
+    },
+    {
+      "tag": "scholarship_overview",
+      "patterns": [
+        "Tell me about the scholarship section",
+        "What are the functions of the scholarship department?",
+        "Information about fee reimbursement",
+        "Which scholarships are available in college?"
+      ],
+      "responses": [
+        "The scholarship section handles the record maintenance and processing of fee reimbursements for SC, ST, BC, Minority, Physically Challenged, and EBC students. It also manages TS E-PASS, National Scholarship Portal (NSP) registrations, Central Merit scholarships, and private organization scholarships."
+      ]
+    },
+    {
+      "tag": "scholarship_staff_contacts",
+      "patterns": [
+        "Who is the incharge of scholarships?",
+        "Scholarship section contact numbers",
+        "Whom to contact for scholarship doubts?",
+        "Give me the names of scholarship staff"
+      ],
+      "responses": [
+        "You can contact K. Narasimha Rao (Incharge & Asst. Prof, ECE Dept), N. Annapurneshwar Rao (Sr. Assistant), or S. Vijay Kumar (Jr. Assistant) for scholarship issues. For immediate queries, you can reach M. Srinivas at 9160123598."
+      ]
+    },
+    {
+      "tag": "scholarship_functions",
+      "patterns": [
+        "What does the scholarship section do?",
+        "How is fee reimbursement processed?",
+        "Scholarship registration help"
+      ],
+      "responses": [
+        "The section coordinates with state government bodies for the sanction of funds and processes various stages of fee reimbursement according to government deadlines. They also manage documents related to fresh and renewal registrations for TS E-PASS and NSP."
+      ]
+    },
+    {
+      "tag": "scholarship_registration_status",
+      "patterns": [
+        "Are scholarship registrations open?",
+        "TS E-PASS fresh and renewal dates",
+        "National scholarship portal updates"
+      ],
+      "responses": [
+        "The TS E-PASS and National Scholarship Portal for fresh and renewal registrations are typically opened for each academic year; currently, information is available for registrations regarding the AY: 2022-23 cycle."
+      ]
+    },
+    {
+      "tag": "placement_overview",
+      "patterns": [
+        "Tell me about MVSR placements",
+        "How are the placements in this college?",
+        "When was the placement cell established?",
+        "General placement information"
+      ],
+      "responses": [
+        "The Placement and Career Guidance Cell was established in 1997 and has helped hundreds of students secure jobs in prestigious companies. It is currently led by Prof. J. Prasanna Kumar, the Dean of Admissions & Placements."
+      ]
+    },
+    {
+      "tag": "placement_contacts",
+      "patterns": [
+        "Who is the placement officer?",
+        "Placement cell contact numbers",
+        "How to contact the placement department?",
+        "Dean of placements email and phone"
+      ],
+      "responses": [
+        "You can contact Prof. J. Prasanna Kumar (Dean Placements) at 9885921778 or email placements@mvsrec.edu.in. Other contacts include Mrs. I. Radha at 9703001818 and Mrs. N. Sravanthi at 9573071855."
+      ]
+    },
+    {
+      "tag": "placement_activities",
+      "patterns": [
+        "What kind of training is provided for placements?",
+        "Does the college provide soft skills training?",
+        "Placement cell activities and guest lectures",
+        "Career planning and personality development"
+      ],
+      "responses": [
+        "The cell organizes training programs and guest lectures on personality development, soft skills, and career planning featuring experts from industry and academia. They also maintain a student database and interact regularly with firms for campus recruitment."
+      ]
+    },
+    {
+      "tag": "top_recruiters",
+      "patterns": [
+        "Which companies visit MVSR for placements?",
+        "List of recruiters mawa",
+        "Does Amazon or Google visit?",
+        "Top companies for CSE and other branches"
+      ],
+      "responses": [
+        "Reputed firms like Infosys, Wipro, Cognizant, Deloitte, Tech Mahindra, Amazon, Capgemini, Virtusa, IBM, and Medha Servo are among the frequent recruiters at MVSR. Other notable companies include Hyundai R&D, Bosch, and L&T Metro."
+      ]
+    },
+    {
+      "tag": "career_counselling",
+      "patterns": [
+        "Do you provide career counselling?",
+        "How can I plan my career at MVSR?",
+        "Can I discuss my field of interest with placement cell?"
+      ],
+      "responses": [
+        "Yes, the Placement & Career Guidance Cell provides special career counselling where students can discuss their fields of interest and analyze career prospects to develop a proper career plan."
+      ]
+    },
+    {
+      "tag": "higher_studies_stats",
+      "patterns": [
+        "How many students go for higher studies?",
+        "Statistics of students pursuing M.Tech or MS",
+        "Percentage of students getting jobs on their own"
+      ],
+      "responses": [
+        "About 40% of students pursue M.Tech or M.S. courses in India and abroad, while about 20% secure jobs independently within six months of completing their course."
+      ]
+    },
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "hii",
+        "helo",
+        "hai",
+        "howdy",
+        "what's up",
+        "sup",
+        "greetings",
+        "hi there",
+        "hello there",
+        "hey there",
+        "namaste",
+        "start"
+      ],
+      "responses": [
+        "Hello! Welcome to MVSR Engineering College's virtual assistant. How can I help you today? You can ask me about admissions, departments, placements, facilities, and more!"
+      ]
+    },
+    {
+      "tag": "farewell",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "take care",
+        "thanks bye",
+        "thank you bye",
+        "ok bye",
+        "cya",
+        "later",
+        "that's all",
+        "nothing else",
+        "done",
+        "exit",
+        "quit"
+      ],
+      "responses": [
+        "Thank you for visiting MVSR Engineering College's chatbot! Feel free to return anytime. Best of luck with your academic journey! Goodbye!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank you",
+        "thanks",
+        "thankyou",
+        "thanks a lot",
+        "thank u",
+        "thx",
+        "ty",
+        "much appreciated",
+        "that helped",
+        "helpful",
+        "great thanks",
+        "awesome thanks",
+        "ok thanks",
+        "got it thanks"
+      ],
+      "responses": [
+        "You're welcome! Is there anything else you'd like to know about MVSR Engineering College? I'm happy to help!"
+      ]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": [
+        "I'm sorry, I didn't quite understand that. Could you please rephrase your question? You can ask me about MVSR's departments, placements, fees, admissions, faculty, facilities, and more!"
+      ]
+    },
+    {
+      "tag": "hostel_info",
+      "patterns": [
+        "Does MVSR have a hostel?",
+        "Hostel facilities in MVSR",
+        "Is there a boys hostel in MVSREC?",
+        "Girls hostel in MVSR",
+        "Accommodation for students",
+        "Where do outstation students stay?",
+        "Hostel fees in MVSR",
+        "Is hostel available on campus?"
+      ],
+      "responses": [
+        "MVSR Engineering College provides hostel facilities for both boys and girls on campus. The hostels are well-equipped with necessary amenities to ensure a comfortable stay for outstation students. For detailed information on hostel fees and availability, please contact the college administration at 040-24240072."
+      ]
+    },
+    {
+      "tag": "grievance_cell",
+      "patterns": [
+        "What is the grievance cell?",
+        "How to register a complaint in MVSR?",
+        "Student grievance committee",
+        "Grievance redressal at MVSREC",
+        "Whom to contact for complaints?",
+        "How to raise a concern in college?",
+        "Student complaint procedure",
+        "Is there a grievance committee?"
+      ],
+      "responses": [
+        "MVSR Engineering College has a dedicated Student Grievance Redressal Committee that addresses academic and non-academic grievances of students in a fair and timely manner. Students can submit grievances in writing to their respective HOD or directly to the committee. The college ensures confidentiality and prompt resolution of all complaints."
+      ]
+    },
+    {
+      "tag": "women_protection_cell",
+      "patterns": [
+        "Is there a women protection cell in MVSR?",
+        "Women cell MVSREC",
+        "Internal complaints committee for women",
+        "Sexual harassment policy MVSR",
+        "Women safety in MVSR campus",
+        "ICC committee college",
+        "Women grievance cell",
+        "How safe is MVSR for female students?"
+      ],
+      "responses": [
+        "MVSR Engineering College has an Internal Complaints Committee (ICC) / Women Protection Cell to ensure a safe and respectful environment for all female students and staff. The cell handles complaints related to harassment and ensures strict action as per UGC and legal guidelines. The campus maintains a zero-tolerance policy towards any form of misconduct."
+      ]
+    },
+    {
+      "tag": "alumni_info",
+      "patterns": [
+        "Tell me about MVSR alumni",
+        "Famous alumni of MVSREC",
+        "Alumni network of MVSR",
+        "Where are MVSR graduates working?",
+        "MVSR alumni association",
+        "Successful graduates from MVSR",
+        "Old students of MVSREC",
+        "Alumni achievements"
+      ],
+      "responses": [
+        "MVSR Engineering College has a strong and growing alumni network spread across top companies and institutions globally. Our alumni hold key positions in organizations like Infosys, Wipro, Google, Amazon, Deloitte, and various government bodies. The college maintains active alumni connections through reunions, mentoring programs, and industry interaction events."
+      ]
+    },
+    {
+      "tag": "internship_industry",
+      "patterns": [
+        "Does MVSR provide internships?",
+        "Industry internship opportunities",
+        "MoU with companies MVSR",
+        "Industry institute interaction cell",
+        "How to get an internship through college?",
+        "Summer internship MVSREC",
+        "Does college help with internships?",
+        "Industrial training at MVSR",
+        "IIIC cell in college",
+        "Industry tie-ups MVSR"
+      ],
+      "responses": [
+        "MVSR Engineering College has an active Industry-Institute Interaction Cell (IIIC) that facilitates internships, industrial visits, and MoUs with leading companies. The college regularly organizes industrial training programs and encourages students to pursue internships in their respective fields. Students can coordinate with the Training & Placement Cell for internship opportunities."
+      ]
+    },
+    {
+      "tag": "college_contact",
+      "patterns": [
+        "What is the contact number of MVSR?",
+        "MVSR college phone number",
+        "Email id of MVSR Engineering College",
+        "How to contact MVSREC?",
+        "College address and contact",
+        "MVSR office contact",
+        "Principal office contact",
+        "MVSR helpline number"
+      ],
+      "responses": [
+        "You can contact MVSR Engineering College at: Address: Nadergul, Saroornagar Mandal, Hyderabad – 501510, Telangana. Phone: 040-24240072 / 040-24240073. Email: principal@mvsrec.edu.in. Website: www.mvsrec.edu.in. The college office is open on all working days from 9:00 AM to 5:00 PM."
+      ]
+    },
+    {
+      "tag": "about_chatbot",
+      "patterns": [
+        "Who are you?",
+        "What can you do?",
+        "Are you a bot?",
+        "What is this chatbot?",
+        "How can you help me?",
+        "Tell me about yourself",
+        "What questions can I ask?",
+        "What do you know about MVSR?"
+      ],
+      "responses": [
+        "I am the official MVSR Engineering College virtual assistant! I can help you with information about: Admissions & Eligibility, Departments & Courses, Faculty & HODs, Fee Structure, Placements & Recruiters, Scholarships, Campus Facilities, Accreditations, and much more. Just type your question and I'll do my best to assist you!"
+      ]
+    }
+  ]
+}
