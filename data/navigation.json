@@ -1,0 +1,170 @@
+{
+  "college": {
+    "name": "MVSR Engineering College",
+    "google_maps_url": "https://maps.app.goo.gl/your-link-here",
+    "boundary": [
+      { "lat": 17.280533, "lng": 78.537408 },
+      { "lat": 17.282305, "lng": 78.537516 },
+      { "lat": 17.282079, "lng": 78.541063 },
+      { "lat": 17.280643, "lng": 78.541016 },
+      { "lat": 17.280726, "lng": 78.539519 },
+      { "lat": 17.280464, "lng": 78.539031 }
+    ],
+    "center": { "lat": 17.281374, "lng": 78.539235 }
+  },
+  "destinations": [
+    {
+      "id": "main_gate",
+      "name": "Main Gate",
+      "category": "entrance",
+      "lat": 17.281862,
+      "lng": 78.537466,
+      "description": "Main entrance of MVSR Engineering College",
+      "icon": "🚪"
+    },
+    {
+      "id": "rock_garden",
+      "name": "Rock Garden",
+      "category": "landmark",
+      "lat": 17.281415,
+      "lng": 78.537607,
+      "description": "Rock Garden near the entrance",
+      "icon": "🪨"
+    },
+    {
+      "id": "boys_hostel",
+      "name": "MVSR Boys Hostel",
+      "category": "hostel",
+      "lat": 17.280767,
+      "lng": 78.537588,
+      "description": "Boys hostel facility",
+      "icon": "🏠"
+    },
+    {
+      "id": "girls_hostel",
+      "name": "MVS Girls Hostel",
+      "category": "hostel",
+      "lat": 17.282148,
+      "lng": 78.537675,
+      "description": "Girls hostel facility",
+      "icon": "🏠"
+    },
+    {
+      "id": "civil_it_block",
+      "name": "Civil & IT Block",
+      "category": "academic",
+      "lat": 17.281664,
+      "lng": 78.538107,
+      "description": "Civil Engineering and IT Department block",
+      "icon": "🏛️"
+    },
+    {
+      "id": "sh_block",
+      "name": "S & H Block",
+      "category": "academic",
+      "lat": 17.281106,
+      "lng": 78.538086,
+      "description": "Science and Humanities block",
+      "icon": "🏛️"
+    },
+    {
+      "id": "mechanical_block",
+      "name": "Mechanical Block",
+      "category": "academic",
+      "lat": 17.281682,
+      "lng": 78.538643,
+      "description": "Mechanical Engineering Department block",
+      "icon": "⚙️"
+    },
+    {
+      "id": "workshop",
+      "name": "Work Shop",
+      "category": "academic",
+      "lat": 17.281010,
+      "lng": 78.538587,
+      "description": "Engineering workshop facility",
+      "icon": "🔧"
+    },
+    {
+      "id": "playground",
+      "name": "MVSR Play Ground",
+      "category": "sports",
+      "lat": 17.281248,
+      "lng": 78.540527,
+      "description": "Main sports and playground area",
+      "icon": "⚽"
+    },
+    {
+      "id": "library",
+      "name": "MVSR Library",
+      "category": "facility",
+      "lat": 17.281884,
+      "lng": 78.538751,
+      "description": "Central library with extensive collection",
+      "icon": "📚"
+    },
+    {
+      "id": "exam_branch",
+      "name": "Examination Branch",
+      "category": "admin",
+      "lat": 17.280564,
+      "lng": 78.538319,
+      "description": "Examination and results branch",
+      "icon": "📝"
+    },
+    {
+      "id": "canteen",
+      "name": "Canteen",
+      "category": "facility",
+      "lat": 17.281023,
+      "lng": 78.539180,
+      "description": "College canteen and food court",
+      "icon": "🍽️"
+    },
+    {
+      "id": "indoor_sports",
+      "name": "Indoor Games / Sports Room",
+      "category": "sports",
+      "lat": 17.280803,
+      "lng": 78.538985,
+      "description": "Indoor sports and games facility",
+      "icon": "🏸"
+    },
+    {
+      "id": "rnd_block",
+      "name": "R&D Block",
+      "category": "academic",
+      "lat": 17.280887,
+      "lng": 78.539463,
+      "description": "Research and Development block",
+      "icon": "🔬"
+    },
+    {
+      "id": "cse_block",
+      "name": "CSE Block",
+      "category": "academic",
+      "lat": 17.281619,
+      "lng": 78.539149,
+      "description": "Computer Science and Engineering Department",
+      "icon": "💻"
+    },
+    {
+      "id": "ece_block",
+      "name": "ECE Block",
+      "category": "academic",
+      "lat": 17.281610,
+      "lng": 78.539561,
+      "description": "Electronics and Communication Engineering Department",
+      "icon": "📡"
+    }
+  ],
+  "categories": {
+    "academic": { "label": "Academic Blocks", "color": "#2563eb" },
+    "facility": { "label": "Facilities",      "color": "#16a34a" },
+    "hostel":   { "label": "Hostels",          "color": "#9333ea" },
+    "sports":   { "label": "Sports",           "color": "#ea580c" },
+    "admin":    { "label": "Administration",   "color": "#dc2626" },
+    "entrance": { "label": "Entrance",         "color": "#0891b2" },
+    "landmark": { "label": "Landmarks",        "color": "#ca8a04" }
+  }
+}

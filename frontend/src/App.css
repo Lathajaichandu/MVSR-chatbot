@@ -126,3 +126,36 @@ body{font-family:'Inter',system-ui,sans-serif;background:#f0f4f8}
 @media(max-width:540px){
   .app{max-width:100%;box-shadow:none}
 }
+
+/* Navigation trigger button */
+.nav-trigger-btn {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all .15s;
+}
+.nav-trigger-btn:hover { background: rgba(255,255,255,0.25); }
+
+/* Nav message bubble */
+.bubble.nav-msg {
+  background: #eff6ff;
+  color: #1e293b;
+  border: 1px solid #bfdbfe;
+}
+.open-map-inline {
+  display: block;
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: inherit;
+}

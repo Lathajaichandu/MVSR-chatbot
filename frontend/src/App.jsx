@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from "react";
 import axios from "axios";
+import Navigation, { extractDestination } from "./components/Navigation";
 import "./App.css";
 
 const SUGGESTIONS = [
@@ -10,7 +11,7 @@ const SUGGESTIONS = [
   "NAAC grade of MVSR",
   "Hostel facilities",
   "Contact details",
-  "NBA accredited courses",
+  "Where is the canteen?",
 ];
 
 function formatTime(iso) {
@@ -18,25 +19,39 @@ function formatTime(iso) {
   return d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
 }
 
-export default function App() {
-  const [messages, setMessages]   = useState([]);
-  const [input, setInput]         = useState("");
-  const [loading, setLoading]     = useState(false);
-  const [status, setStatus]       = useState("checking");
-  const [savedBadge, setSavedBadge] = useState(false);
-  const bottomRef                 = useRef(null);
-  const inputRef                  = useRef(null);
+// Detect navigation intent in message
+function isNavIntent(msg) {
+  const triggers = [
+    "where is", "where's", "location of", "how to reach",
+    "navigate to", "directions to", "find", "show me",
+    "take me to", "go to", "map", "navigate",
+    "canteen", "library", "hostel", "cse block", "ece block",
+    "main gate", "playground", "workshop", "examination branch",
+    "mechanical block", "civil block", "r&d", "indoor",
+  ];
+  const m = msg.toLowerCase();
+  return triggers.some(t => m.includes(t));
+}
 
-  // Health check on mount
+export default function App() {
+  const [messages, setMessages]       = useState([]);
+  const [input, setInput]             = useState("");
+  const [loading, setLoading]         = useState(false);
+  const [status, setStatus]           = useState("checking");
+  const [savedBadge, setSavedBadge]   = useState(false);
+  const [showNav, setShowNav]         = useState(false);
+  const [navDest, setNavDest]         = useState(null);
+  const bottomRef                     = useRef(null);
+  const inputRef                      = useRef(null);
+
   useEffect(() => {
     axios.get("/api/health")
       .then(r => setStatus(r.data.ollama ? "online" : "offline"))
       .catch(() => setStatus("offline"));
 
-    // Welcome message
     setMessages([{
       role: "bot",
-      content: "Hello! Welcome to MVSR Engineering College's official assistant. I can help you with information about departments, admissions, placements, fees, facilities, and more.\n\nWhat would you like to know?",
+      content: "Hello! Welcome to MVSR Engineering College's official assistant. I can help you with departments, admissions, placements, fees, facilities, and campus navigation.\n\nWhat would you like to know?",
       timestamp: new Date().toISOString(),
     }]);
   }, []);
@@ -51,9 +66,29 @@ export default function App() {
     setInput("");
 
     const userMsg = { role: "user", content: msg, timestamp: new Date().toISOString() };
-    const history = messages.map(m => ({ role: m.role === "bot" ? "assistant" : "user", content: m.content }));
+    const history = messages.map(m => ({
+      role: m.role === "bot" ? "assistant" : "user",
+      content: m.content,
+    }));
 
     setMessages(prev => [...prev, userMsg]);
+
+    // Navigation intent — open map directly
+    if (isNavIntent(msg)) {
+      const dest = extractDestination(msg);
+      setNavDest(dest);
+      setShowNav(true);
+      setMessages(prev => [...prev, {
+        role: "bot",
+        content: dest
+          ? `Sure! Opening campus map and highlighting your destination. Tap 🧭 to get directions.`
+          : `Opening the campus navigation map! You can search and find any building or facility inside MVSR.`,
+        timestamp: new Date().toISOString(),
+        isNav: true,
+      }]);
+      return;
+    }
+
     setLoading(true);
 
     try {
@@ -99,7 +134,12 @@ export default function App() {
             </div>
           </div>
         </div>
-        {savedBadge && <div className="saved-badge">✓ Info saved</div>}
+        <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+          {savedBadge && <div className="saved-badge">✓ Info saved</div>}
+          <button className="nav-trigger-btn" onClick={() => { setNavDest(null); setShowNav(true); }}>
+            🗺️ Map
+          </button>
+        </div>
       </header>
 
       {/* Messages */}
@@ -108,17 +148,21 @@ export default function App() {
           <div key={i} className={`msg-wrap ${m.role}`}>
             {m.role === "bot" && <div className="bot-avatar">🎓</div>}
             <div className="msg-inner">
-              <div className={`bubble ${m.role} ${m.isError ? "error" : ""}`}>
+              <div className={`bubble ${m.role} ${m.isError ? "error" : ""} ${m.isNav ? "nav-msg" : ""}`}>
                 {m.content.split("\n").map((line, j) => (
-                  <span key={j}>{line}{j < m.content.split("\n").length - 1 && <br/>}</span>
+                  <span key={j}>{line}{j < m.content.split("\n").length - 1 && <br />}</span>
                 ))}
+                {m.isNav && (
+                  <button className="open-map-inline" onClick={() => setShowNav(true)}>
+                    Open Campus Map 🗺️
+                  </button>
+                )}
               </div>
               <div className="ts">{formatTime(m.timestamp)}</div>
             </div>
           </div>
         ))}
 
-        {/* Typing indicator */}
         {loading && (
           <div className="msg-wrap bot">
             <div className="bot-avatar">🎓</div>
@@ -128,7 +172,6 @@ export default function App() {
           </div>
         )}
 
-        {/* Suggestions — show only at start */}
         {messages.length === 1 && !loading && (
           <div className="suggestions">
             {SUGGESTIONS.map((s, i) => (
@@ -158,11 +201,19 @@ export default function App() {
           aria-label="Send"
         >
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-            <line x1="22" y1="2" x2="11" y2="13"/>
-            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            <line x1="22" y1="2" x2="11" y2="13" />
+            <polygon points="22 2 15 22 11 13 2 9 22 2" />
           </svg>
         </button>
       </footer>
+
+      {/* Navigation Modal */}
+      {showNav && (
+        <Navigation
+          onClose={() => { setShowNav(false); setNavDest(null); }}
+          initialDestination={navDest}
+        />
+      )}
     </div>
   );
 }
